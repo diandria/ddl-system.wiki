@@ -6,8 +6,7 @@
 
 ****
 
-
 ### Indíce
 
-1. [Integrantes](#")
-2. [Sobre o Sistema](#)
+1. <a href="https://github.com/diandria/ddl-system/wiki/Integrantes">Integrantes</a>
+2. <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema">Sobre o Sistema</a>
