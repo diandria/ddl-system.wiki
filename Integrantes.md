@@ -39,6 +39,8 @@ Trabalhando dia a dia para me tornar uma grande profissional na área de tecnolo
 <br>
 <img src="https://avatars.githubusercontent.com/u/64085503?s=460&u=1c408cc786c913000bef1cdcaf430c97014cb002&v=4" align="left" width="150"/>
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis augue risus, maximus nec augue eget, pellentesque mollis sem. Quisque ac justo eget nibh commodo accumsan. Integer dui massa, fermentum vitae consectetur ac, iaculis eget magna. Nunc eget purus nec tortor lacinia vehicula. Curabitur laoreet lobortis cursus. Curabitur ac ante fermentum, aliquam mauris id, bibendum urna. Sed ex erat, mattis ut nulla in, tempus malesuada arcu. Fusce condimentum massa non hendrerit finibus. Vestibulum in tellus id urna efficitur iaculis ac sed mauris. Pellentesque pellentesque mi nec lorem consequat pulvinar.
+<br>
+<br>
 <p align="right">
     <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git icon" width="40" height="40" /> </a>
     <a href="https://www.debian.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="linux icon" width="40" height="40" /> </a>
@@ -61,6 +63,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis augue risus, maxim
 <h2 align="center">Leonardo Willers Alves Pinto</h2>
 <img src="https://avatars.githubusercontent.com/u/57870208?s=400&u=25555a663713ae48ea92edc1268088c0e1ea2bb6&v=4" align="right" width="150"/>
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis augue risus, maximus nec augue eget, pellentesque mollis sem. Quisque ac justo eget nibh commodo accumsan. Integer dui massa, fermentum vitae consectetur ac, iaculis eget magna. Nunc eget purus nec tortor lacinia vehicula. Curabitur laoreet lobortis cursus. Curabitur ac ante fermentum, aliquam mauris id, bibendum urna. Sed ex erat, mattis ut nulla in, tempus malesuada arcu. Fusce condimentum massa non hendrerit finibus. Vestibulum in tellus id urna efficitur iaculis ac sed mauris. Pellentesque pellentesque mi nec lorem consequat pulvinar.
+<br>
+<br>
 <p align="left">
     <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git icon" width="40" height="40" /> </a>
     <a href="https://www.debian.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="linux icon" width="40" height="40" /> </a>
