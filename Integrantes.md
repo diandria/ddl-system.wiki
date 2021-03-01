@@ -35,10 +35,10 @@ Trabalhando dia a dia para me tornar uma grande profissional na área de tecnolo
 </p>
 
 <br><br>
-<h2 align="center">Daiane Urias Pereira</h2>
+<h2 align="center">Daiane da Silva Urias Pereira</h2>
 <br>
 <img src="https://avatars.githubusercontent.com/u/64085503?s=460&u=1c408cc786c913000bef1cdcaf430c97014cb002&v=4" align="left" width="150"/>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis augue risus, maximus nec augue eget, pellentesque mollis sem. Quisque ac justo eget nibh commodo accumsan. Integer dui massa, fermentum vitae consectetur ac, iaculis eget magna. Nunc eget purus nec tortor lacinia vehicula. Curabitur laoreet lobortis cursus. Curabitur ac ante fermentum, aliquam mauris id, bibendum urna. Sed ex erat, mattis ut nulla in, tempus malesuada arcu. Fusce condimentum massa non hendrerit finibus. Vestibulum in tellus id urna efficitur iaculis ac sed mauris. Pellentesque pellentesque mi nec lorem consequat pulvinar.
+Muito prazer, me chamo Daiane, sou estudante de Ciência da Computação, no quarto semestre noturno. Sou formada em Técnico de Informática, e atualmente estagiária na fintech Creditas 💚🚀. 
 <br>
 <br>
 <p align="right">
