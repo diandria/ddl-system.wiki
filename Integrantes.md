@@ -62,7 +62,7 @@ Muito prazer, me chamo Daiane, sou estudante de Ciência da Computação, no qua
 <br><br>
 <h2 align="center">Leonardo Willers Alves Pinto</h2>
 <img src="https://avatars.githubusercontent.com/u/57870208?s=400&u=25555a663713ae48ea92edc1268088c0e1ea2bb6&v=4" align="right" width="150"/>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis augue risus, maximus nec augue eget, pellentesque mollis sem. Quisque ac justo eget nibh commodo accumsan. Integer dui massa, fermentum vitae consectetur ac, iaculis eget magna. Nunc eget purus nec tortor lacinia vehicula. Curabitur laoreet lobortis cursus. Curabitur ac ante fermentum, aliquam mauris id, bibendum urna. Sed ex erat, mattis ut nulla in, tempus malesuada arcu. Fusce condimentum massa non hendrerit finibus. Vestibulum in tellus id urna efficitur iaculis ac sed mauris. Pellentesque pellentesque mi nec lorem consequat pulvinar.
+Prazer , meu nome é Leonardo Willers Alves Pinto , tenho 21 anos curso ciências da computação na Universidade Presbiteriana Mackenzie , atualmente em tempos livres estudo em plataformas de ensino online para aprender novas tecnologias , atualmente faço iniciação com bolsa do CNPq (desenvolvimento de um sistema robótico controlado por tecnologia vestível para reabilitação e análise de parâmetros da marcha), fora que estou estagiando no Grupo Enesa focado em infraestrutura e redes . Aprendendo um pouco de tudo para no futuro se tornar um bom profissional.
 <br>
 <br>
 <p align="left">
