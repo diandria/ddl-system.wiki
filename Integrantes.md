@@ -10,7 +10,12 @@
 
 <h2 align="center">Diandria Xavier Ferreira</h2>
 <img src="https://avatars.githubusercontent.com/u/57846538?s=460&u=73ea771b82f23b0eb87d06e36d940c09ec3592d1&v=4" align="right" width="150"/>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis augue risus, maximus nec augue eget, pellentesque mollis sem. Quisque ac justo eget nibh commodo accumsan. Integer dui massa, fermentum vitae consectetur ac, iaculis eget magna. Nunc eget purus nec tortor lacinia vehicula. Curabitur laoreet lobortis cursus. Curabitur ac ante fermentum, aliquam mauris id, bibendum urna. Sed ex erat, mattis ut nulla in, tempus malesuada arcu. Fusce condimentum massa non hendrerit finibus. Vestibulum in tellus id urna efficitur iaculis ac sed mauris. Pellentesque pellentesque mi nec lorem consequat pulvinar.
+Oii! Meu nome é Diandria, tenho 19 anos e estou cursando o 4º Semestre (quase metade amém rsrs) de Ciência da Computação.<br>
+Atualmente estou estagiando na Gentrop, como fullstack developer. Uma grande apaixonada por aprender novas tecnologias, e entusiasta de padronizações (viva a Clean Architecture)
+<br>
+Trabalhando dia a dia para me tornar uma grande profissional na área de tecnologia!
+<br>
+<br>
 <p align="left">
     <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git icon" width="40" height="40" /> </a>
     <a href="https://www.debian.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="linux icon" width="40" height="40" /> </a>
