@@ -21,6 +21,6 @@ O fluxo das ações podem ser descritas da seguinte forma:
 
 ### Desenho
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/desenho-gameflix.png" width="800"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/desenho-gameflix-v2.png"/>
   <p><i>Fluxo do sistema</i></p>
 </div>
