@@ -35,7 +35,7 @@ Autores
  <sub><b>Leonardo Willers Alves Pinto</b></sub></a> 
 
 
- [![GitHub Badge](https://img.shields.io/badge/-GitHub-gray?style=flat-square&logo=GitHub&logoColor=white&link=https://github.com/DaianedaSilva)](https://github.com/DaianedaSilva) [![Gmail Badge](https://img.shields.io/badge/-Contato-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:daiane.supereira@gmail.com)](mailto:daiane.supereira@gmail.com)
+ [![GitHub Badge](https://img.shields.io/badge/-GitHub-gray?style=flat-square&logo=GitHub&logoColor=white&link=https://github.com/LeonardoWAP)](https://github.com/LeonardoWAP) [![Gmail Badge](https://img.shields.io/badge/-Contato-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:leo.willers.alves@gmail.com)](mailto:leo.willers.alves@gmail.com)
 
 </td>
     
