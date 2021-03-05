@@ -12,7 +12,7 @@ O projeto consiste na assinatura de jogos mensalmente, como se fosse um aluguel 
  
 O fluxo das ações pode ser descrito da seguinte forma: 
 
-   O <i>usuário<i> se registra na plataforma, e pode escolher entre 3 assinaturas: básico, padrão e premium, onde cada uma oferece uma quantidade de jogos diferentes. A assinatura deve ser paga mensalmente, então após a escolha da mesma é selecionado a forma de pagamento, que é direcionado para uma instituição de pagamento 
+   O <i>usuário</i> se registra na plataforma, e pode escolher entre 3 assinaturas: básico, padrão e premium, onde cada uma oferece uma quantidade de jogos diferentes. A assinatura deve ser paga mensalmente, então após a escolha da mesma é selecionado a forma de pagamento, que é direcionado para uma instituição de pagamento 
 
 Com o registro ativo na plataforma o usuário precisa entrar na mesma utilizando seu login e senha, onde terá acesso aos jogos, de acordo com a assinatura escolhida, podendo buscar os jogos, visualizar as informações, baixá-los e deletá-los. 
 
