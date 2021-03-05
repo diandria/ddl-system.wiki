@@ -1,10 +1,10 @@
 Autores
 <hr>
 
-<div style="margin: auto;">
+
 
 <table >
-  <tr ">
+  <tr>
     <td align="center">
 
 
@@ -39,17 +39,6 @@ Autores
 
 </td>
     
- </tr>
+</tr>
 
 </table>
-
-
-
-
-
-
-</div>
-
-
-
-
