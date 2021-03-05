@@ -8,5 +8,8 @@
 
 ## Indíce
 
-1. <a href="https://github.com/diandria/ddl-system/wiki/Integrantes">Integrantes</a>
-2. <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema">Sobre o Sistema</a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Integrantes"><b>Integrantes</b></a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema"><b>Sobre o Sistema</b></a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#descrição">Descrição</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#desenho">Desenho</a>
+
