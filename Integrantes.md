@@ -10,7 +10,7 @@
 
 <h2 align="center">Diandria Xavier Ferreira</h2>
 <img src="https://avatars.githubusercontent.com/u/57846538?s=460&u=73ea771b82f23b0eb87d06e36d940c09ec3592d1&v=4" align="right" width="150"/>
-Oii! Meu nome é Diandria, tenho 19 anos e estou cursando o 4º Semestre (quase metade amém rsrs) de Ciência da Computação.<br>
+Oii! Meu nome é Diandria, tenho 19 anos e estou cursando o 4º Semestre de Ciência da Computação.<br>
 Atualmente estou estagiando na Gentrop :yellow_heart:, como fullstack developer. Uma grande apaixonada por aprender novas tecnologias, e entusiasta de padronizações (viva a Clean Architecture).
 <br>
 Trabalhando dia a dia para me tornar uma grande profissional na área de tecnologia!
