@@ -9,7 +9,11 @@
 ## Indíce
 
 - <a href="https://github.com/diandria/ddl-system/wiki/Integrantes"><b>Integrantes</b></a>
-- <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema"><b>Sobre o Sistema</b></a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#descrição">Descrição</a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#desenho">Desenho</a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema"><b>Descrição</b></a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema"><b>Entendendo o cenário de negócio da aplicação</b></a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#descrição">Analise do cenário</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#desenho">Quais são as fronteiras</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#desenho">Lista das atividades do negócio</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#desenho">Informações de entrada e saída de cada atividade de negócio</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Sobre-o-Sistema#desenho">Diagrama do fluxo de atividade</a>
 
