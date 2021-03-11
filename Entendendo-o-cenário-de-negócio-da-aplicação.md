@@ -1,0 +1,1 @@
+Entendendo o cenário de negócio da aplicação
