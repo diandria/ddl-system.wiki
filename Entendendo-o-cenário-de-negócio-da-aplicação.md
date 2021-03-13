@@ -39,8 +39,9 @@ Aqui foi definido uma lista das atividades de negócio que cada elemento partici
     - _Enviar o jogo_ → Envia para o Administrador as credenciais do jogo solicitado
 
 ### Informações de entrada e saída de cada atividade de negócio
-A definir
+Abaixo temos um modelo de Diagrama de Atividade para ilustrar as informações de entrada e saída de cada atividade de negócio listas nos tópicos anteriores.
+
 #### Diagrama do fluxo de atividade
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-atividades.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-atividades-v2.png"/>
 </div>
