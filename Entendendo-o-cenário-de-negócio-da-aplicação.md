@@ -13,23 +13,23 @@ O principal problema que tínhamos era, nem todos gostariam de comprar um jogo d
 ### Quais são as fronteiras
 Definimos aqui quem e o quê pode ter interação com o negócio:
 
-- Usuários → pessoas que vão utilizar a plataforma para ter acesso aos jogos
-- Administrador → vai ter acesso a parte de administração do site, por exemplo disponibilizar o jogo na plataforma
-- Fornecedor de jogos → vai disponibilizar os jogos que o administrador irá inserir na plataforma
+- Usuários → pessoas que vão utilizar do negócio para ter acesso aos jogos
+- Administrador → vai ter acesso a parte de administração do negocio, por exemplo disponibilizar o jogo para o usuário
+- Fornecedor de jogos → vai disponibilizar os jogos que o administrador irá repassar para o usuário
 
 ### Lista das atividades do negócio
 Aqui foi definido uma lista das atividades de negócio que cada elemento participa:
 - **Usuários**
-    - Solicitar registro na plataforma
+    - Solicitar registro 
     - Receber solicitação de pagamento
     - Efetuar ou não pagamento
-    - Acessar plataforma
+    - Acessar 
     - Solicitar acesso ao jogo
     - Acessar o jogo
 
 - **Administrador**
     - Receber solicitação de registro do usuário
-    - Registrar o usuário na plataformar
+    - Registrar o usuário na plataforma
     - Enviar solicitação de pagamento ao usuário
     - Não receber pagamento do usuário,
         - Bloquear o acesso
