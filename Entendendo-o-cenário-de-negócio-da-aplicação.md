@@ -20,30 +20,23 @@ Definimos aqui quem e o quê pode ter interação com o negócio:
 ### Lista das atividades do negócio
 Aqui foi definido uma lista das atividades de negócio que cada elemento participa:
 - **Clientes**
-    - Solicitar registro 
-    - Receber solicitação de pagamento
-    - Efetuar ou não pagamento
-    - Acessar 
-    - Solicitar acesso ao jogo
-    - Acessar o jogo
+    - _Solicitar jogo_ → Solicita o jogo para o administrador
+    - _Receber solicitação de pagamento_ → Recebe do administrador a solicitação de pagamento para poder acessar o jogo
+    - _Utilizar o jogo_ → Após o pagamento recebe o 'acesso' ao jogo por um determinado tempo
 
 - **Administrador**
-    - Receber solicitação de registro do usuário
-    - Registrar o usuário na plataforma
-    - Enviar solicitação de pagamento ao usuário
-    - Não receber pagamento do usuário,
-        - Bloquear o acesso
-        - Enviar solicitação de pagamento
-    - Receber o pagamento do usuário
-        - Liberar acesso do usuário à plataforma
-    - Receber solicitação de  liberação do jogo
-    - Enviar ao fornecedor de jogos a solicitação do jogo
-    - Receber o jogo do fornecedor
-    - Liberar acesso ao jogo para o usuário
+    - _Verificar disponibilidade do jogo_ → O administrador verifica se o jogo solicitado pelo é existente no catálogo
+    - _Emitir solicitação de pagamento_ → Se o jogo existir é solicitado o pagamento do aluguel do jogo para o cliente
+    - _Receber pagamento_ → O administrador recebe o pagamento do aluguel
+    - _Enviar solicitação do jogo_ → Envia para o fornecedor de jogos a solicitação da credencial que da acesso ao jogo
+    - _Receber jogo_ → Recebe do fornecedor a credencial de acesso do jogo
+    - _Liberar acesso ao jogo_ → Envia para o cliente as credenciais de jogo que recebeu do fornecedor 
+    - _Informar o não pagamento_ → Se não houver pagamento por parte do cliente é informado ao cliente sobre o não pagamento e disponibilizado a possibilidade de efetuar o pagamento novamente
+    - _Restringir o cliente_ → Se o pagamento não for concluído é restringido o acesso do cliente ao negócio
 
 - **Provedores/empresas de jogos**
-    - Receber solicitação do administrador para a liberação do jogo
-    - Enviar o jogo para o administrador
+    - _Receber solicitação do jogo_ → Recebe do administrador uma solicitação das credenciais de um jogo
+    - _Enviar o jogo_ → Envia para o Administrador as credenciais do jogo solicitado
 
 ### Informações de entrada e saída de cada atividade de negócio
 A definir
