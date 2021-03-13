@@ -8,18 +8,18 @@
 ## Entendendo o cenário de negócio da aplicação
 
 ### Analise do cenário
-O principal problema que tínhamos era, nem todos gostariam de comprar um jogo de alto custo no qual irá utiliza-lo somente por um período de tempo e depois ficará sem uso. Para resolver esse problema foi pensado o sistema do Gameflix, onde você paga uma mensalidade e de acordo com o plano escolhido você pode ter acesso a determinados jogos, durante o período da mensalidade.
+O principal problema que tínhamos era, nem todos gostariam de comprar um jogo de alto custo no qual irá utiliza-lo somente por um período de tempo e depois ficará sem uso. Para resolver esse problema foi pensado no projeto do Gameflix, onde você paga um determinado valor para um jogo e pode utiliza-lo por um período de tempo.
 
 ### Quais são as fronteiras
 Definimos aqui quem e o quê pode ter interação com o negócio:
 
-- Usuários → pessoas que vão utilizar do negócio para ter acesso aos jogos
-- Administrador → vai ter acesso a parte de administração do negocio, por exemplo disponibilizar o jogo para o usuário
-- Fornecedor de jogos → vai disponibilizar os jogos que o administrador irá repassar para o usuário
+- **Clientes** → pessoas que vão utilizar do negócio para ter acesso aos jogos por um período de tempo.
+- **Administrador** → vai ter acesso a parte de administrativa do negocio, por exemplo disponibilizar o jogo para o cliente.
+- **Fornecedor de jogos** → vai disponibilizar os jogos que o administrador irá repassar para o cliente.
 
 ### Lista das atividades do negócio
 Aqui foi definido uma lista das atividades de negócio que cada elemento participa:
-- **Usuários**
+- **Clientes**
     - Solicitar registro 
     - Receber solicitação de pagamento
     - Efetuar ou não pagamento
