@@ -25,13 +25,13 @@ Aqui foi definido uma lista das atividades de negócio que cada elemento partici
     - _Utilizar o jogo_ → Após o pagamento recebe o 'acesso' ao jogo por um determinado tempo
 
 - **Administrador**
-    - _Verificar disponibilidade do jogo_ → O administrador verifica se o jogo solicitado pelo é existente no catálogo
+    - _Verificar disponibilidade do jogo_ → O administrador verifica se o jogo solicitado pelo cliente é existente no catálogo
     - _Emitir solicitação de pagamento_ → Se o jogo existir é solicitado o pagamento do aluguel do jogo para o cliente
     - _Receber pagamento_ → O administrador recebe o pagamento do aluguel
     - _Enviar solicitação do jogo_ → Envia para o fornecedor de jogos a solicitação da credencial que da acesso ao jogo
     - _Receber jogo_ → Recebe do fornecedor a credencial de acesso do jogo
     - _Liberar acesso ao jogo_ → Envia para o cliente as credenciais de jogo que recebeu do fornecedor 
-    - _Informar o não pagamento_ → Se não houver pagamento por parte do cliente é informado ao cliente sobre o não pagamento e disponibilizado a possibilidade de efetuar o pagamento novamente
+    - _Informar o não pagamento_ → Se não houver pagamento por parte do cliente é informado sobre o não pagamento e disponibilizado a possibilidade de efetuar o pagamento novamente
     - _Restringir o cliente_ → Se o pagamento não for concluído é restringido o acesso do cliente ao negócio
 
 - **Provedores/empresas de jogos**
