@@ -46,4 +46,6 @@ No dicionário de dados abaixo temos uma descrição resumida dos atores e de se
 
 
 ### Diagrama de caso de uso
-
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-caso-de-uso.png"/>
+</div>
