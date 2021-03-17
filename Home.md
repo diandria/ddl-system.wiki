@@ -20,4 +20,6 @@
   - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#identificação-dos-atores">Identificação dos atores</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#listagem-dos-processos-para-cada-ator">Listagem dos processos para cada ator</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#dicionario-de-dados">Dicionário de dados</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#atores">Atores</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#usos">Usos</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#diagrama-de-caso-de-uso">Diagrama de caso de uso</a>
