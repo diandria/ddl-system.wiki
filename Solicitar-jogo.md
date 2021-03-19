@@ -7,7 +7,7 @@
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Solicitar jogo
 ## Solicitar jogo
 
-### Casos de Solicitar jogo - Visão _cliente_
+### Caso de Uso Solicitar jogo - Visão _cliente_
 | Identificador | UC001 |
 | ------------ | ------------ |
 | Nome | Solicitar afiliação |
