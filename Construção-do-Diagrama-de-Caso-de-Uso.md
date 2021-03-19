@@ -21,7 +21,6 @@ Para cada ator do nosso diagrama temos os seguintes processos:
     - Solicitar Jogo
 - **Administrador:**
     - Aprovar Solicitação
-    - Solicitar Credencial
 - **Fornecedor de jogos:**
     - Fornecer credencial do jogo
 
