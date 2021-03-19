@@ -36,12 +36,12 @@
 
 ### Fluxo alternativo - Passo 4: Fornecedor sem credenciais disponíveis
 | Ações do ator | Ações do sistema |
-| ------------ | ------------ |
-|  | 2. Sistema informa que todas as credenciais possíveis ja está em uso, e que não será possivel fornecer uma nova <br> 3. Sistema pede para que o administrador entre em contato com os fornecedores solicitando maior número de credenciais disponíveis <br> 4. Sistema volta para a tela de pesquisa de fornecedor |
+| ------------  | ------------ |
+|               | 2. Sistema informa que todas as credenciais possíveis ja está em uso, e que não será possivel fornecer uma nova <br> 3. Sistema pede para que o administrador entre em contato com os fornecedores solicitando maior número de credenciais disponíveis <br> 4. Sistema volta para a tela de pesquisa de fornecedor |
 
 
 ### Fluxo alternativo - Passo 9: Dados inválidos ou faltantes
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 5. Sistema informa ao administrador que os dados estão inválidos<br>6. Sistema continua no passo 8 |
-|  |  |
+|              | 5. Sistema informa ao administrador que os dados estão inválidos<br>6. Sistema continua no passo 8 |
+|              |  |
