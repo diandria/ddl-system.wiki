@@ -23,3 +23,7 @@
     - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#atores">Atores</a>
     - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#usos">Usos</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#diagrama-de-caso-de-uso">Diagrama de caso de uso</a>
+- <a href="https://github.com/diandria/ddl-system/wiki/"><b>Especificação de Cenário de Caso de Uso</b></a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Aprovar-solicitação-do-jogo">Aprovar solicitação do jogo</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Fornecer-jogo">Fornecer jogo</a>
