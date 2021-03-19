@@ -36,14 +36,14 @@
 ### Fluxo alternativo - Passo 5: _Jogo não encontrado_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 5. O sistema informa que o jogo informado pelo usuário não existe no catalogo<br> 6. Sistema pede para que o usuário verifique a ortografia<br> 7. Sistema volta para a tela perguntando o nome do jogo |
+|  | 5. O sistema informa que o jogo informado pelo usuário não existe no catalogo<br> 6. Sistema pede para que o usuário verifique a ortografia<br> 7. Sistema volta a partir do passo 3 |
 
 ### Fluxo alternativo - Passo 11: _O cliente não dá o aceite no valor do aluguel_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| 11. O usuário não da aceite no valor | 12. Sistema irá voltar para tela pedindo o periodo de utilização do jogo |
+| 11. O usuário não da aceite no valor | 12. Sistema irá volta a partir passo 7 |
 
 ### Fluxo alternativo - Passo 17: _Pagamento não é concluído_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 17. Sistema reconhece que pagamento não foi efetivado<br> 18. Sistema exibe a informação para o usuário "Transação não autorizada"<br> 19. Sistema exibe a tela do formulário para preenchimento dos dados bancários |
+|  | 17. Sistema reconhece que pagamento não foi efetivado<br> 18. Sistema exibe a informação para o usuário "Transação não autorizada"<br> 19. Sistema volta a partir do passo 13 |
