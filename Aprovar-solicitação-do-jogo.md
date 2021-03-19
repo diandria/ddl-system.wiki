@@ -25,8 +25,7 @@
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 |  |  1. Sistema envia notificação que foi feita uma solicitação de uso de um novo jogo por um cliente|
-|2. Administrador acessa a solicitação
-3. Administrador busca na plataforma quem é o fornecedor do jogo solicitado  | 4. Sistema busca na base de dados os fornecedores, e a quantidade de credenciais que pode ser solicitada para cada fornecedor
+|2. Administrador acessa a solicitação <br> 3. Administrador busca na plataforma quem é o fornecedor do jogo solicitado  | 4. Sistema busca na base de dados os fornecedores, e a quantidade de credenciais que pode ser solicitada para cada fornecedor
 5. Sistema envia uma tabela para o administrador com as informações coletadas |
 | 6. Administrador seleciona um fornecedor e submete | 7. Sistema irá exibir uma tela pedindo nome do jogo, tempo de uso da credencial, nome e  CPF  do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor. |
 | 8. Administrador preenche os campos solicitados e submete| 9. Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos
