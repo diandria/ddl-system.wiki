@@ -44,4 +44,3 @@
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 |              | 5. Sistema informa ao administrador que os dados estão inválidos<br>6. Sistema continua no passo 8 |
-|              |  |
