@@ -40,7 +40,6 @@ No dicionário de dados abaixo temos uma descrição resumida dos atores e de se
 | ------------ | ------------ |
 | Solicitar jogo | O cliente irá escolher um dos jogos para alugar, e irá preencher uma solicitação que será encaminhado para o administrador do Gameflix |
 | Aprovar solicitação do jogo | O administrador irá receber uma solicitação do cliente, a partir dai irá verificar se o jogo solicitado esta em seu catalogo, se estiver irá solicitar o jogo ao fornecedor de jogos, que retornará com a credencial e o administrador irá repassar essa credencial para o cliente |
-| Liberar o jogo para o cliente | O administrador irá receber por parte da empresa fornecedora de jogos a credencial do jogo solicitado pelo cliente e irá repassar essa credencial para o cliente. Servindo de intermediario. |
 | Fornecer credencial | O fornecedor irá receber a solicitação da liberação, e irá liberar a credencial solicitada repassando-a para o administrador|
 
 
