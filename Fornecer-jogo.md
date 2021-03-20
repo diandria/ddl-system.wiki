@@ -24,9 +24,12 @@
 
 <br>
 
-### Fluxo alternativo - Passo x: Jogo não encontrado
+### Fluxo alternativo - Passo 3: Contrato não está ativo
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  |  |
-|  |  |
-|  |  |
+| 2.Fornecedor verifica que o contrato com a Gameflix não está mais ativo e a notifica. | 3.Sistema recebe notificação que o contrato não está ativo e não foi possivel efetuar o cadastro da credencial.<br>4.Sistema atualiza no banco de dados que o fornecedor não está mais ativo.<br>5.Sistema notifica administrador para entrar em contato com fornecedor e com o cliente , avisando que não foi possivel efetuar a credencial. |
+
+### Fluxo alternativo - Passo 5: Solicitação com tempo invalido.
+| Ações do ator | Ações do sistema |
+| ------------ | ------------ |
+| |  |
