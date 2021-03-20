@@ -44,7 +44,7 @@ _**TIA: 3190751-2**_
 ### Fluxo alternativo - Passo 6: _Dados incorretos ou inválidos_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 5. O sistema sistema informa que os dados estão incorretos<br> 6. Sistema volta para passo 3 |
+|  | 6. O sistema informa que os dados estão incorretos<br> 7. Sistema volta para passo 3 |
 
 ### Fluxo alternativo - Passo 11: _O cliente não dá o aceite no valor do aluguel_
 | Ações do ator | Ações do sistema |
