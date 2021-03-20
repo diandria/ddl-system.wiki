@@ -14,10 +14,10 @@
 | Atores |  Administrador da Gameflix (principal) |
 | Sumário | Permitir aprovação na plataforma Gameflix. da solicitação do jogo feita pelo cliente |
 | Complexidade | Media  |
-| Pré-condições |  |
-| Pós-condição |  |
-| Pontos de Inclusão |  |
-| Pontos de Extensão |  |
+| Pré-condições | Administrador devidamente logado na plataforma na aba de administração do sistema  |
+| Pós-condição | Credencial entregue ao administrador, Estado de ativação da credencial |
+| Pontos de Inclusão |  Não Há |
+| Pontos de Extensão |  Não Há |
 
 <br>
 
