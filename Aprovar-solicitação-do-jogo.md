@@ -11,7 +11,7 @@ _**Nome: Daiane da Silva Urias Pereira**_ <br>
 _**TIA: 4199227-1**_
 
 ### Caso de Uso Aprovar solicitação do jogo - Visão Administrador
-| Identificador | UC001 |
+| Identificador | UC002 |
 | ------------ | ------------ |
 | Nome |  Aprovar Solicitação |
 | Atores |  Administrador da Gameflix (principal) |
