@@ -2,8 +2,8 @@
 
 
 <br> Fornecer Jogo
-<br>Nome : Leonardo Willers Alves Pinto
-##TIA  : 41949420
+<br>Nome : _**Leonardo Willers Alves Pinto**_
+<br>TIA  : **_41949420_**
 ### Caso de Uso Fornecer Jogo - Visão Fornecedor
 | Identificador | UC003 |
 | ------------ | ------------            |
