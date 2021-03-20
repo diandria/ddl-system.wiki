@@ -7,6 +7,9 @@
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Solicitar jogo
 ## Solicitar jogo
 
+_**Nome: Diandria Xavier Ferreira**_ <br>
+_**TIA: 3190751-2**_
+
 ### Caso de Uso Solicitar jogo - Visão _cliente_
 | Identificador | UC001 |
 | ------------ | ------------ |
