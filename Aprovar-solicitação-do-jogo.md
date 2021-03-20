@@ -4,7 +4,7 @@
   <br>
 </div>
 
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Solicitar jogo
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Aprovar solicitação do jogo
 ## Aprovar solicitação do jogo
 
 _**Nome: Daiane da Silva Urias Pereira**_ <br>
