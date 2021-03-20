@@ -1,0 +1,32 @@
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Solicitar jogo
+## Solicitar jogo
+
+### Caso de Uso Fornecer Jogo - Visão Fornecedor
+| Identificador | UC003 |
+| ------------ | ------------            |
+| Nome | Fornecer Credencial             |
+| Atores |Fornecedor de Jogos (Principal)|
+| Sumário | Permitir que as credencias dos jogos sejam liberadas para serem utilizadas na plataforma Gameflix|
+| Complexidade | Media |
+| Pré-condições |  |
+| Pós-condição |  |
+| Pontos de Inclusão | Não ha  |
+| Pontos de Extensão |  Não ha |
+
+<br>
+
+### Fluxo principal
+| Ações do ator | Ações do sistema |
+| ------------ | ------------ |
+|  | 1. Sistema envia solicitação para o email do fornecedor. contendo os dados ( Nome do cliente e CPF , tempo de uso da credencial , numero identificação do contrato com a game |
+| 2.Fornecedor acessa a solicitação <br>3.Fornecedor verifica se o contrato ainda está ativo.<br>4.Fornecedor registra os dados do cliente em uma credencial.<br>                                               5.Fornecedor ativa a credencial pelo tempo de uso estipulado pelo cliente.                                         <br>6.Fornecedor envia a credencial para a Gameflix.  |7.Sistema recebe uma notificação , em que teve uma resposta do fornecedor.<br>                                                                                                 8.Sistema registra na base de dados que foram utilizadas mais uma credencial desse fornecedor<br>9.Sistema atualiza o perfil do cliente com a credencial. <br>10.Sistema notifica administrador que foi enviada a credencial e espera a ativação  |
+
+
+<br>
+
+### Fluxo alternativo - Passo x: Jogo não encontrado
+| Ações do ator | Ações do sistema |
+| ------------ | ------------ |
+|  |  |
+|  |  |
+|  |  |
