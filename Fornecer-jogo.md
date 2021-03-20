@@ -1,5 +1,5 @@
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Solicitar jogo
-## Solicitar jogo
+## Fornecer Jogo
 
 ### Caso de Uso Fornecer Jogo - Visão Fornecedor
 | Identificador | UC003 |
