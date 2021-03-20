@@ -6,7 +6,7 @@
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Fornecer Jogo
 
 
-<br> Fornecer Jogo
+## Fornecer Jogo
 <br>Nome : _**Leonardo Willers Alves Pinto**_
 <br>TIA  : **_41949420_**
 ### Caso de Uso Fornecer Jogo - Visão Fornecedor
