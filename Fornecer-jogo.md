@@ -8,7 +8,7 @@
 | Atores |Fornecedor de Jogos (Principal)|
 | Sumário | Permitir que as credencias dos jogos sejam liberadas para serem utilizadas na plataforma Gameflix|
 | Complexidade | Media |
-| Pré-condições |  |
+| Pré-condições | O fornecedor precisa ter um contrato com a Gameflix.  |
 | Pós-condição |  |
 | Pontos de Inclusão | Não ha  |
 | Pontos de Extensão |  Não ha |
