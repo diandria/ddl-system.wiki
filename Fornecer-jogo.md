@@ -32,4 +32,16 @@
 ### Fluxo alternativo - Passo 5: Solicitação com tempo invalido.
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| |  |
+| 6.Fornecedor verifica que o tempo pedido pelo cliente é muito maior ou menor do que o permitido no contrato.<br>7.Fornecedor notifica Gameflix do ocorrido , solicitando um novo tempo de uso da credencial.| 8.Sistema recebe notificação que o tempo de uso é invalido.<br>9.Sistema contata administrador para que solicite ao cliente um prazo de utilização valido. |
+
+
+
+
+
+
+
+
+
+
+
+
