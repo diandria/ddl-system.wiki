@@ -41,10 +41,20 @@ _**TIA: 3190751-2**_
 | ------------ | ------------ |
 |  | 5. O sistema informa que o jogo informado pelo usuário não existe no catalogo<br> 6. Sistema pede para que o usuário verifique a ortografia<br> 7. Sistema volta a partir do passo 3 |
 
+### Fluxo alternativo - Passo 6: _Dados incorretos ou inválidos_
+| Ações do ator | Ações do sistema |
+| ------------ | ------------ |
+|  | 5. O sistema sistema informa que os dados estão incorretos<br> 6. Sistema volta para passo 3 |
+
 ### Fluxo alternativo - Passo 11: _O cliente não dá o aceite no valor do aluguel_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 | 11. O usuário não da aceite no valor | 12. Sistema irá volta a partir passo 7 |
+
+### Fluxo alternativo - Passo 15: _Dados incorretos ou inválidos_
+| Ações do ator | Ações do sistema |
+| ------------ | ------------ |
+|  | 15. O sistema sistema informa que os dados estão incorretos<br> 6. Sistema volta para passo 13 |
 
 ### Fluxo alternativo - Passo 17: _Pagamento não é concluído_
 | Ações do ator | Ações do sistema |
