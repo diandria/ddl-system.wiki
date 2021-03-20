@@ -7,6 +7,9 @@
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Solicitar jogo
 ## Solicitar jogo
 
+#Nome: Daiane da Silva Urias Pereira
+#TIA: 4199227-1
+
 ### Caso de Uso Solicitar jogo - Visão cliente
 | Identificador | UC001 |
 | ------------ | ------------ |
