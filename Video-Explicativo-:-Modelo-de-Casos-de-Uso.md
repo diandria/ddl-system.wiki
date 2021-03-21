@@ -7,23 +7,11 @@
 ****
 
 ## Video Explicativo : Modelo de Casos de Uso
-<style>
-"store.custom#about-us": {
-   "blocks": [
-     "flex-layout.row#about-us",
-     "iframe"
-   ]
- },
 
-"iframe": {
-  "props": {
-    "src": "https://www.youtube.com/embed/AAs3_2GGrxE",
-    "width": 560,
-    "heigth": 315,
-  }
-</style>
+
+
+<div>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/AAs3_2GGrxE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-<div>
 
 </div>
