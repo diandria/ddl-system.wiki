@@ -27,4 +27,4 @@
   - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Aprovar-solicitação-do-jogo">Aprovar solicitação do jogo</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Fornecer-jogo">Fornecer jogo</a>
-- <a href="https://github.com/diandria/ddl-system/wiki/"><b>Video Explicativo : Modelo de Casos de Uso</b></a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso"><b>Video Explicativo : Modelo de Casos de Uso</b></a>
