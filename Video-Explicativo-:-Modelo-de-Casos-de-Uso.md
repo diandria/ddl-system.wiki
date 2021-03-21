@@ -8,4 +8,14 @@
 
 ## Video Explicativo : Modelo de Casos de Uso
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AAs3_2GGrxE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/AAs3_2GGrxE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</body>
+</html>
