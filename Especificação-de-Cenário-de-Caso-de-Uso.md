@@ -1,5 +1,17 @@
 <div align="center">
   <img src="https://i.pinimg.com/originals/b0/1d/b0/b01db07a2e196a4cee5cb18a0c1a86c6.png" />
   <h1><b>DDL System</b></h1>
-  <p>Este projeto consiste nas etapas para o desenvolvimento da modelagem de um negócio.<br>O tema escolhido pelo grupo foi <i>"Tema 2 - Alguém faz cessão de uso de "Algo" de Outro Alguém durante um período de tempo mediante a pagamento e esse algo fica reservado para o Alguém"</i></p>
+  <p>Nessa seção temos a  Especificação de Cenário de Caso de Uso</p>
 </div>
+
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Especificação de Cenário de Caso de Uso
+
+## Especificação de Cenário de Caso de Uso
+
+Cenários de Caso de Uso:
+- **Diandria Xavier:**
+    - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
+- **Daiane da Silva Urias Pereira:**
+    - <a href="https://github.com/diandria/ddl-system/wiki/Aprovar-solicitação-do-jogo">Aprovar solicitação do jogo</a>
+- **Leonardo Willers Alves Pinto:**
+    - <a href="https://github.com/diandria/ddl-system/wiki/Fornecer-jogo">Fornecer jogo</a>
