@@ -36,6 +36,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 <br>
 * Multiplicidade
+         
          - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo; ;
          - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
 
