@@ -28,16 +28,15 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
     - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
 <h3>  Descrição dos Atributos da Classe Jogo </h3>
 
-| Atributos | Descrição |
-| ------------- | ------------- |
-| Nome | Nome do jogo que será alugado |
-| Quantidade | Um jogo pode ter várias copias, sendo assim este atributo representa a quantidade de jogos disponíveis ainda para ser alugado|
-|Fornecedores | Um jogo pode ter diferentes fornecedores, este atributo é uma lista dos possíveis fornecedores que estão disponíveis para solicitar a credencial do jogo.|
+     | Atributos | Descrição |
+     | ------------- | ------------- |
+     | Nome | Nome do jogo que será alugado |
+     | Quantidade | Um jogo pode ter várias copias, sendo assim este atributo representa a quantidade de jogos disponíveis ainda para ser alugado|
+     |Fornecedores | Um jogo pode ter diferentes fornecedores, este atributo é uma lista dos possíveis fornecedores que estão disponíveis para solicitar a credencial do jogo.|
 
-
-       - Multiplicidade
-           - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo; 
-           - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
+    - Multiplicidade
+      - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo; 
+      - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
 
 - <b> Aluguel </b>
     - O aluguel é a solicitação do cliente, onde terá um  valor a ser pago e o cliente que solicitou; 
