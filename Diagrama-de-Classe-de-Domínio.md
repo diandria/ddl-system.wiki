@@ -25,22 +25,14 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 ### Dicionário - Identidade Conceitual das Classes
 
 - <b> Jogo </b>
-    -A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
-| Identificador | UC003 |
-| ------------ | ------------            |
-| Nome | Fornecer Credencial             |
-| Atores |Fornecedor de Jogos (Principal)|
-| Sumário | Permitir que as credencias dos jogos sejam liberadas para serem utilizadas na plataforma Gameflix|
-| Complexidade | Media |
-| Pré-condições | O fornecedor precisa ter um contrato com a Gameflix.  |
-| Pós-condição | O fornecedor entrega a credencial registrada. |
-| Pontos de Inclusão | Não ha  |
-| Pontos de Extensão |  Não ha |
+    - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
 
 | Atributos | Descrição |
+| ------------- | ------------- |
 | Nome | Nome do jogo que será alugado |
 | Quantidade | Um jogo pode ter várias copias, sendo assim este atributo representa a quantidade de jogos disponíveis ainda para ser alugado|
 |Fornecedores | Um jogo pode ter diferentes fornecedores, este atributo é uma lista dos possíveis fornecedores que estão disponíveis para solicitar a credencial do jogo.|
+
 <br>
     - <b> <i> Multiplicidade </i> </b>  
          - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo; ;
