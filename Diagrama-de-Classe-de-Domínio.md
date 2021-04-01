@@ -18,3 +18,6 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 - credencial do jogo/chave de acesso
 
 ### Diagrama de Classe de Domínio
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/desenho-gameflix-Page-6.png"/>
+</div>
