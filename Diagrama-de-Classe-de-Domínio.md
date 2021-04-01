@@ -35,7 +35,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 |Fornecedores | Um jogo pode ter diferentes fornecedores, este atributo é uma lista dos possíveis fornecedores que estão disponíveis para solicitar a credencial do jogo.|
 
 <br>
-    - <b> <i> Multiplicidade </i> </b>  
+    - _**Multiplicidade **_
          - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo; ;
          - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
 
