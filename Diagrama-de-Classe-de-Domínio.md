@@ -27,6 +27,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 ## Dicionário - Identidade Conceitual das Classes
 
 <h3><b> Jogo </b></h3>
+
   - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
 <h4>  Descrição dos Atributos da Classe Jogo </h4>
 
@@ -42,6 +43,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 
 <h3><b> Aluguel </b></h3>
+
   - A classe aluguel representa a reserva do cliente de um jogo,  onde terá os atributos: Valor, Cliente; 
 <h4>  Descrição dos Atributos da Classe Aluguel </h4>
 
@@ -55,6 +57,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 
 <h3><b> Credencial </b></h3>
+
   - A classe credencial representa a chave de acesso para liberar uma cópia de um jogo,  onde terá os atributos: Token, Duração, Cliente, Fornecedor;
 <h4>  Descrição dos Atributos da Classe Credencial </h4>
 
