@@ -1,8 +1,18 @@
 <div align="center">
   <img src="https://i.pinimg.com/originals/b0/1d/b0/b01db07a2e196a4cee5cb18a0c1a86c6.png" />
-  <p>Nessa seção temos uma análise mais aprofundada sobre o cenário de negócio da aplicação</p>
+  <p>Nessa seção temos o Diagrama de Classe de Domínio</p>
   <br>
 </div>
 
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Diagrama de Classe de Domínio
-## Entendendo o cenário de negócio da aplicação
+
+## Diagrama de Classe de Domínio
+
+### Substantivos utilizados
+Para a criação das classes analisamos o nosso cenário de negócio e separamos os substantivos:
+- jogo
+- aluguel
+- quantidade de jogos
+- preço do aluguel
+- tempo máximo e mínimo de aluguel
+- credencial do jogo/chave de acesso
