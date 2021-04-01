@@ -22,10 +22,10 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
   <img src="https://github.com/diandria/ddl-system/blob/main/img/desenho-gameflix-Page-6.png"/>
 </div>
 
-### Dicionário - Identidade Conceitual das Classes
+## Dicionário - Identidade Conceitual das Classes
 
-- <b> Jogo </b>
-    - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
+<h3><b> Jogo </b></h3>
+   - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
 <h4>  Descrição dos Atributos da Classe Jogo </h4>
 
 | Atributos | Descrição |
@@ -33,18 +33,36 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | Nome | Nome do jogo que será alugado |
 | Quantidade | Um jogo pode ter várias copias, sendo assim este atributo representa a quantidade de jogos disponíveis ainda para ser alugado|
 |Fornecedores | Um jogo pode ter diferentes fornecedores, este atributo é uma lista dos possíveis fornecedores que estão disponíveis para solicitar a credencial do jogo.|
-
 <h4>  Multiplicidade da Classe Jogo </h4>
+   - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel só tem um jogo; 
+   - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
 
-    - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel só tem um jogo; 
-    - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
 
-- <b> Aluguel </b>
-    - O aluguel é a solicitação do cliente, onde terá um  valor a ser pago e o cliente que solicitou; 
-    - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo pode solicitar vários alugueis.
+<h3><b> Aluguel </b></h3>
+   - A classe aluguel representa a reserva do cliente de um jogo,  onde terá os atributos: Valor, Cliente; 
+<h4>  Descrição dos Atributos da Classe Aluguel </h4>
 
-- <b> Credencial </b>
-    - A credencial terá como atributos, um token de acesso, duração da ativação do jogo, o cliente que irá receber o jogo, e o fornecedor que forneceu esse jogo; 
-    - A credencial será referente a um e somente uma cópia do jogo;
-    - Um jogo, por ter várias copias, poderá ter varias credenciais;
+| Atributos | Descrição |
+| ------------- | ------------- |
+| Valor | O aluguel tem um valor que deve ser pago pelo cliente, este atributo representa este valor. |
+| Cliente | Um aluguel está atrela a um cliente, que deseja reservar um jogo,  este atributo representa o nome do cliente. |
+
+<h4>  Multiplicidade da Classe Aluguel </h4>
+   - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo, por ter diferentes copias, pode solicitar vários alugueis.
+
+
+<h3><b> Credencial </b></h3>
+   -A classe credencial representa a chave de acesso para liberar uma cópia de um jogo,  onde terá os atributos: Token, Duração, Cliente, Fornecedor;
+<h4>  Descrição dos Atributos da Classe Credencial </h4>
+
+| Atributos | Descrição |
+| ------------- | ------------- |
+| Token | Para liberar o jogo é necessário uma chave de acesso que será registrada na plataforma. Este  atributo representa esta chave. |
+| Duração  | A liberação do jogo terá uma duração especifica, solicitada pelo cliente. Este atributo representa quanto tempo o jogo ficará ativo para o cliente que fez o aluguel.  |
+| Cliente | O jogo será liberado para um cliente especifico que fez a solicitação do aluguel, na credencial temos a identificação deste cliente, representado por este atributo.  |
+|Fornecedor   | Por um jogo ter vários fornecedores diferentes, a credencial que ativara uma copia do jogo deve ter especificado qual fornecedor liberou aquela chave de acesso, este atributo representa a identificação do fornecedor |
+
+<h4>  Multiplicidade da Classe Credencial </h4>
+   - A credencial será referente a um e somente uma cópia do jogo
+   - Um jogo, por ter várias copias,  poderá ter varias credenciais
 
