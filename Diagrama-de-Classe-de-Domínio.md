@@ -27,7 +27,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 ## Dicionário - Identidade Conceitual das Classes
 
 <h3><b> Jogo </b></h3>
-   - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
+  - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome, Quantidade, Fornecedores; 
 <h4>  Descrição dos Atributos da Classe Jogo </h4>
 
 | Atributos | Descrição |
@@ -36,12 +36,13 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | Quantidade | Um jogo pode ter várias copias, sendo assim este atributo representa a quantidade de jogos disponíveis ainda para ser alugado|
 |Fornecedores | Um jogo pode ter diferentes fornecedores, este atributo é uma lista dos possíveis fornecedores que estão disponíveis para solicitar a credencial do jogo.|
 <h4>  Multiplicidade da Classe Jogo </h4>
-   - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel só tem um jogo; 
-   - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
+
+  - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel só tem um jogo; 
+  - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
 
 
 <h3><b> Aluguel </b></h3>
-   - A classe aluguel representa a reserva do cliente de um jogo,  onde terá os atributos: Valor, Cliente; 
+  - A classe aluguel representa a reserva do cliente de um jogo,  onde terá os atributos: Valor, Cliente; 
 <h4>  Descrição dos Atributos da Classe Aluguel </h4>
 
 | Atributos | Descrição |
@@ -50,11 +51,11 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | Cliente | Um aluguel está atrela a um cliente, que deseja reservar um jogo,  este atributo representa o nome do cliente. |
 
 <h4>  Multiplicidade da Classe Aluguel </h4>
-   - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo, por ter diferentes copias, pode solicitar vários alugueis.
+  - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo, por ter diferentes copias, pode solicitar vários alugueis.
 
 
 <h3><b> Credencial </b></h3>
-   -A classe credencial representa a chave de acesso para liberar uma cópia de um jogo,  onde terá os atributos: Token, Duração, Cliente, Fornecedor;
+  - A classe credencial representa a chave de acesso para liberar uma cópia de um jogo,  onde terá os atributos: Token, Duração, Cliente, Fornecedor;
 <h4>  Descrição dos Atributos da Classe Credencial </h4>
 
 | Atributos | Descrição |
@@ -65,6 +66,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 |Fornecedor   | Por um jogo ter vários fornecedores diferentes, a credencial que ativara uma copia do jogo deve ter especificado qual fornecedor liberou aquela chave de acesso, este atributo representa a identificação do fornecedor |
 
 <h4>  Multiplicidade da Classe Credencial </h4>
-   - A credencial será referente a um e somente uma cópia do jogo
-   - Um jogo, por ter várias copias,  poderá ter varias credenciais
+
+  - A credencial será referente a um e somente uma cópia do jogo
+  - Um jogo, por ter várias copias,  poderá ter varias credenciais
 
