@@ -4,5 +4,5 @@
   <br>
 </div>
 
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Entendendo o cenário de negócio da aplicação
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Diagrama de Classe de Domínio
 ## Entendendo o cenário de negócio da aplicação
