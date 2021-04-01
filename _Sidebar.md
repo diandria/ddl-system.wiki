@@ -18,3 +18,5 @@
   - <a href="https://github.com/diandria/ddl-system/wiki/Aprovar-solicitação-do-jogo">Aprovar solicitação do jogo</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Fornecer-jogo">Fornecer jogo</a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso"><b>Video Explicativo : Modelo de Casos de Uso</b></a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Diagrama%20de%20Classe%20de%20Dom%C3%ADnio"><b>Diagrama de Classe de Domínio
+</b></a>
