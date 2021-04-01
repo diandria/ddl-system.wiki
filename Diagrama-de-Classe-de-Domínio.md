@@ -53,6 +53,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | Cliente | Um aluguel está atrela a um cliente, que deseja reservar um jogo,  este atributo representa o nome do cliente. |
 
 <h4>  Multiplicidade da Classe Aluguel </h4>
+
   - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo, por ter diferentes copias, pode solicitar vários alugueis.
 
 
