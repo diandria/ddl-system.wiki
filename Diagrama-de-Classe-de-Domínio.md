@@ -25,7 +25,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 ### Dicionário - Identidade Conceitual das Classes
 
 - <b> Jogo </b>
-    - Classe que representa o jogo que irá ser alugado por um cliente; 
+    - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá o nome do jogo, quantidades disponíveis para alugar e os possíveis fornecedores; 
     - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo;
     - O mesmo precisa de uma credencial para ser ativada;
     - Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
