@@ -24,6 +24,18 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 ### Dicionário - Identidade Conceitual das Classes
 
-- <b>Jogo </b>
-    - Classe que representa o jogo que irá ser alugado por um cliente. O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo;
-    - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo;
+- <b> Jogo </b>
+    - Classe que representa o jogo que irá ser alugado por um cliente; 
+    - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo;
+    - O mesmo precisa de uma credencial para ser ativada;
+    - Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo.
+
+- <b> Aluguel </b>
+    - O aluguel é a solicitação do cliente, onde terá um  valor a ser pago e o cliente que solicitou; 
+    - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo pode solicitar vários alugueis.
+
+- <b> Credencial </b>
+    - A credencial terá como atributos, um token de acesso, duração da ativação do jogo, o cliente que irá receber o jogo, e o fornecedor que forneceu esse jogo; 
+    - A credencial será referente a um e somente uma cópia do jogo;
+    - Um jogo, por ter várias copias, poderá ter varias credenciais;
+
