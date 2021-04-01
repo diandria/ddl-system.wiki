@@ -16,6 +16,8 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 - preço do aluguel
 - tempo máximo e mínimo de aluguel
 - credencial do jogo/chave de acesso
+- cliente
+- fornecedor
 
 ### Diagrama de Classe de Domínio
 <div align="center">
