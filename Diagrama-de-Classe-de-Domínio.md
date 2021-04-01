@@ -21,3 +21,9 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 <div align="center">
   <img src="https://github.com/diandria/ddl-system/blob/main/img/desenho-gameflix-Page-6.png"/>
 </div>
+
+### Dicionário - Identidade Conceitual das Classes
+
+- <b>Jogo </b>
+    - Classe que representa o jogo que irá ser alugado por um cliente. O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel so tem um jogo;
+    - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo;
