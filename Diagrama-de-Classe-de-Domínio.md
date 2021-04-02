@@ -50,7 +50,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | Atributos | Descrição |
 | ------------- | ------------- |
 | Valor | O aluguel tem um valor que deve ser pago pelo cliente, este atributo representa este valor. |
-| Cliente | Um aluguel está atrela a um cliente, que deseja reservar um jogo,  este atributo representa o nome do cliente. |
+| Cliente | Um aluguel está atrelado a um cliente, que deseja reservar um jogo,  este atributo representa o nome do cliente. |
 
 <h4>  Multiplicidade da Classe Aluguel </h4>
 
