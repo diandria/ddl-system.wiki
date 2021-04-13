@@ -26,18 +26,17 @@
 ### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 1. Sistema envia solicitação para o email do fornecedor. contendo os dados ( Nome do cliente e CPF , tempo de uso da credencial , numero identificação do contrato com a game). |
-| 2.Fornecedor acessa a solicitação <br>3.Fornecedor verifica se o contrato ainda está ativo.<br>4.Fornecedor registra os dados do cliente em uma credencial.<br>                                               5.Fornecedor ativa a credencial pelo tempo de uso estipulado pelo cliente.                                         <br>6.Fornecedor envia a credencial para a Gameflix.  |7.Sistema recebe uma notificação , em que teve uma resposta do fornecedor.<br>                                                                                                 8.Sistema registra na base de dados que foram utilizadas mais uma credencial desse fornecedor<br>9.Sistema atualiza o perfil do cliente com a credencial. <br>10.Sistema notifica administrador que foi enviada a credencial e espera a ativação  |
+|1.Fornecedor acessa a solicitação do administrador, por email ,contendo os dados ( Nome do cliente e CPF , tempo de uso da credencial , numero identificação do contrato com a game).  <br>2.Fornecedor verifica se o contrato ainda está ativo.<br>3.Fornecedor registra os dados do cliente em uma credencial .<br>                                               4.Fornecedor ativa a credencial pelo tempo de uso estipulado pelo cliente.                                         <br>5.Fornecedor envia a credencial para a Gameflix.  |6.Sistema recebe uma notificação , que teve uma resposta do fornecedor.<br>                                                                                                 7.Sistema registra na base de dados que foram utilizadas mais uma credencial desse fornecedor<br>8.Sistema notifica administrador que foi enviada a credencial e espera a ativação  |
 
 
 <br>
 
-### Fluxo alternativo - Passo 3: Contrato não está ativo
+### Fluxo alternativo - Passo 2: Contrato não está ativo
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 | 2.Fornecedor verifica que o contrato com a Gameflix não está mais ativo e a notifica. | 3.Sistema recebe notificação que o contrato não está ativo e não foi possivel efetuar o cadastro da credencial.<br>4.Sistema atualiza no banco de dados que o fornecedor não está mais ativo.<br>5.Sistema notifica administrador para entrar em contato com fornecedor e com o cliente , avisando que não foi possivel efetuar a credencial. |
 
-### Fluxo alternativo - Passo 5: Solicitação com tempo invalido.
+### Fluxo alternativo - Passo 4: Solicitação com tempo invalido.
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 | 6.Fornecedor verifica que o tempo pedido pelo cliente é muito maior ou menor do que o permitido no contrato.<br>7.Fornecedor notifica Gameflix do ocorrido , solicitando um novo tempo de uso da credencial.| 8.Sistema recebe notificação que o tempo de uso é invalido.<br>9.Sistema contata administrador para que solicite ao cliente um prazo de utilização valido. |
