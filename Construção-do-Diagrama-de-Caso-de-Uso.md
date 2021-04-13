@@ -19,8 +19,15 @@ Para a criação desse diagrama de caso de uso teremos como atores:
 Para cada ator do nosso diagrama temos os seguintes processos:
 - **Cliente:**
     - Solicitar Jogo
+    - Verificar Status da Solicitação
+
 - **Administrador:**
-    - Aprovar Solicitação
+    - Verificar Solicitação
+    - Restringir Cliente
+    - Solicitar Credencial
+    - Verificar Disponibilidade dos Jogos
+    - Enviar Jogo para o Cliente
+
 - **Fornecedor de jogos:**
     - Fornecer credencial do jogo
 
@@ -31,15 +38,20 @@ No dicionário de dados abaixo temos uma descrição resumida dos atores e de se
 #### Atores
 | Ator  | Descrição  |
 | ------------ | ------------ |
-| Cliente  | Usuários que vão usar do negócio para ter acesso aos jogos |
+|  Cliente  | Usuários que vão usar do negócio para ter acesso aos jogos |
 |  Administrador | Funcionário da Gameflix que irá gerenciar os pedidos |
 |  Fornecedor de jogos | Empresa que possui parceria com a empresa, que irá disponibilizar as credenciais dos jogos|
 
 #### Usos
 | Uso | Descrição  |
 | ------------ | ------------ |
-| Solicitar jogo | O cliente irá escolher um dos jogos para alugar, e irá preencher uma solicitação que será encaminhado para o administrador do Gameflix |
-| Aprovar solicitação do jogo | O administrador irá receber uma solicitação do cliente, a partir dai irá verificar se o jogo solicitado esta em seu catalogo, se estiver irá solicitar o jogo ao fornecedor de jogos, que retornará com a credencial e o administrador irá repassar essa credencial para o cliente |
+| Solicitar Jogo | O cliente irá escolher um dos jogos para alugar, e irá preencher uma solicitação que será encaminhado para o administrador do Gameflix, será feita uma solicitação de pagamento o qual deve escolher ou não pagar |
+|Verificar Status da Solicitação| O cliente tem a opção de verificar o status de sua solicitação|
+| Verificar Solicitação| O administrador pode a qualquer momento verificar as solicitações dos clientes feitas |
+|Restringir Cliente | Ao verificar que não foi realizado o pagamento do aluguel o administrador pode restringir o cliente|
+|Solicitar Credencial| Administrador pode solicitar uma credencial de acesso para um jogo, a um dos fornecedores parceiros |
+|Enviar Jogo para o Cliente| Ao ter uma credencial de acesso para um jogo, o administrador pode ativar para o cliente e disponibilizar o acesso|
+|Verificar Disponibilidade dos Jogos| O administrador pode verificar a qualquer momento quais jogos estão ou não disponíveis na plataforma|
 | Fornecer credencial | O fornecedor irá receber a solicitação da liberação, e irá liberar a credencial solicitada repassando-a para o administrador|
 
 
