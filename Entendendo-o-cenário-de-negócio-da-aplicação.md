@@ -43,5 +43,5 @@ Abaixo temos um modelo de Diagrama de Atividade para ilustrar as informações d
 
 #### Diagrama do fluxo de atividade
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-atividades-v2.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-fluxo.png"/>
 </div>
