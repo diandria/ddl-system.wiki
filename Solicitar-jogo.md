@@ -15,10 +15,10 @@ _**TIA: 3190751-2**_
 | ------------ | ------------ |
 | Nome | Solicitar afiliação |
 | Atores | Cliente (principal) |
-| Sumário | Permite que o cliente solicite a credencial de um jogo na plataforma Gameflix |
+| Sumário | Permite que o cliente solicite o aluguel de um jogo na plataforma Gameflix |
 | Complexidade | Alto |
-| Pré-condições | O cliente deve estar registrado e logado na plataforma |
-| Pós-condição | Credenciais de acesso ao jogo; informações do tempo máximo de utilização do jogo |
+| Pré-condições | O cliente deve estar registrado na plataforma |
+| Pós-condição | Credenciais de acesso ao jogo |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 
@@ -41,22 +41,12 @@ _**TIA: 3190751-2**_
 | ------------ | ------------ |
 |  | 5. O sistema informa que o jogo informado pelo usuário não existe no catalogo<br> 6. Sistema pede para que o usuário verifique a ortografia<br> 7. Sistema volta a partir do passo 3 |
 
-### Fluxo alternativo - Passo 6: _Dados incorretos ou inválidos_
+### Fluxo alternativo - Passo 13: _O cliente não dá o aceite no valor do aluguel_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 6. O sistema informa que os dados estão incorretos<br> 7. Sistema volta para passo 3 |
+| 13. O usuário não da aceite no valor | 14. Sistema irá volta a partir passo 9 |
 
-### Fluxo alternativo - Passo 11: _O cliente não dá o aceite no valor do aluguel_
+### Fluxo alternativo - Passo 17: _Dados incorretos ou inválidos_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| 11. O usuário não da aceite no valor | 12. Sistema irá volta a partir passo 7 |
-
-### Fluxo alternativo - Passo 15: _Dados incorretos ou inválidos_
-| Ações do ator | Ações do sistema |
-| ------------ | ------------ |
-|  | 15. O sistema sistema informa que os dados estão incorretos<br> 6. Sistema volta para passo 13 |
-
-### Fluxo alternativo - Passo 17: _Pagamento não é concluído_
-| Ações do ator | Ações do sistema |
-| ------------ | ------------ |
-|  | 17. Sistema reconhece que pagamento não foi efetivado<br> 18. Sistema exibe a informação para o usuário "Transação não autorizada"<br> 19. Sistema volta a partir do passo 13 |
+|  | 18. O sistema sistema informa que os dados estão incorretos<br> 19. Sistema volta para passo 15 |
