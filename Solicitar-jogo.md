@@ -13,7 +13,7 @@ _**TIA: 3190751-2**_
 ### Caso de Uso Solicitar jogo - Visão _cliente_
 | Identificador | UC001 |
 | ------------ | ------------ |
-| Nome | Solicitar afiliação |
+| Nome | Solicitar jogo |
 | Atores | Cliente (principal) |
 | Sumário | Permite que o cliente solicite o aluguel de um jogo na plataforma Gameflix |
 | Complexidade | Alto |
