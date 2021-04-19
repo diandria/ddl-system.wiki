@@ -27,11 +27,12 @@ _**TIA: 3190751-2**_
 ### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| 1. Cliente informa seu email e senha e loga na plataforma | 2. O sistema busca por email e senha no banco de dados a fim de buscar o cadastro do cliente. <br>3. O sistema exibe na tela um campo perguntando o nome do jogo |
-| 4. Cliente preenche e submete | 5. Sistema irá fazer a busca do jogo no banco de dados<br> 6. Sistema ira fazer a validação dos dados<br> 7. Sistema irá exibir para o cliente uma tela perguntando a quantidade de tempo que deseja alugar o jogo |
-| 8. Cliente preenche e submete | 9. Sistema ira realizar o calculo do valor do aluguel com base na quantidade de dias informada pelo usuário<br>10. Sistema irá exibir para o cliente a informação do preço do aluguel do jogo |
-| 11. Cliente irá dar o aceite no valor | 12. Sistema irá armazenar o pedido de aluguel no banco de dado<br> 13. Sistema irá exibir para o cliente um formulário solicitando informações de pagamento (Forma de pagamento, Nome, Número do cartão) |
-| 14. Cliente irá preenche as informações de pagamento e submete | 15. Sistema irá validar os dados<br> 16. Sistema irá aguardar aprovação do pagamento<br> 17. Sistemas recebe a confirmação de pagamento<br> 18. Sistema envia uma notificação com a solitação para o administrador  |
+| 1. Cliente informa suas credenciais | 2. O sistema busca as credenciais no banco de dados validando as credenciais do cliente. <br>3. O sistema solicita o nome do jogo |
+| 4. Cliente informa o nome do jogo | 5. Sistema busca do jogo informado no banco de dados<br> 6. Sistema exibe as opções de jogos encontrados<br> 7. Sistema pede para que o cliente escolha um dos jogos exibidos |
+| 8. Cliente informa o jogo escolhido| 9. Sistema solicita a quantidade de tempo do aluguel|
+| 10. Cliente informa o tempo que deseja alugar o jogo | 11. Sistema calcula do valor do aluguel com base na quantidade de dias informada pelo cliente<br>12. Sistema exibe para o cliente a informação do preço do aluguel do jogo |
+| 13. Cliente aceita o valor | 14. Sistema armazena o pedido de aluguel no banco de dados<br> 15. Sistema exibe para o cliente um formulário solicitando informações de pagamento (Forma de pagamento, Nome, Número do cartão) |
+| 16. Cliente preenche as informações de pagamento | 17. Sistema valida os dados<br> 18. Sistema envia uma notificação com a solicitação para o administrador  |
 
 <br>
 
