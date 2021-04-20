@@ -18,7 +18,7 @@ _**TIA: 3190751-2**_
 | Sumário | Permite que o cliente solicite o aluguel de um jogo na plataforma Gameflix |
 | Complexidade | Alto |
 | Pré-condições | O cliente deve estar registrado na plataforma |
-| Pós-condição | Solicitação de aluguel do jogo |
+| Pós-condição | Solicitação de aluguel do jogo gerada |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 
