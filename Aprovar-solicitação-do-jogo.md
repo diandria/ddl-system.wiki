@@ -27,11 +27,12 @@ _**TIA: 4199227-1**_
 ### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| 1. Administrador acessa a plataforma <br> 2. Administrador busca na plataforma quem é o fornecedor do jogo solicitado | 3. Sistema busca na base de dados os fornecedores, e a quantidade de credenciais que pode ser solicitada para cada fornecedor <br> 4. Sistema envia uma tabela para o administrador com as informações coletadas|
-| 5. Administrador seleciona um fornecedor e submete | 6. Sistema irá exibir uma tela pedindo nome do jogo, tempo de uso da credencial, nome e  CPF  do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor. |
-| 7. Administrador preenche os campos solicitados e submete| 8. Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos <br> 9. Sistema avisa que foi enviado com sucesso ao fornecedor |
-|10. Administrador recebe uma notificação que foi enviada com sucesso, a solicitação| 11. Sistema espera a resposta do fornecedor <br> 12. Sistema notifica para o administrador que o fornecedor enviou uma resposta  |
-|13. Administrador acessa a resposta do fornecedor <br>   |
+| 1. Administrador acessa a plataforma <br> 2. Administrador busca na plataforma as solicitações pendentes | 3. Sistema mostra todas as solicitações pendentes para o administrador |
+| 4. Administrador acessa uma das solicitações com status de pagamento aprovado  |5. Sistema mostra as informações da solicitação (nome do cliente, nome do jogo, duração do aluguel, fornecedores disponíveis) <br> 6. Sistema mostra opção para escolher qual fornecedor escolher|
+|7. Administrador seleciona um fornecedor e submete| 8. Sistema solicita o nome do jogo, tempo de uso da credencial, nome e  CPF  do cliente que solicita o jogo e numero de identificação do contrato com o fornecedor.|
+| 9. Administrador preenche e submete| 10. Sistema envia para o fornecedor escolhido uma solicitação contendo os dados submetidos <br> 11. Sistema avisa que foi enviado com sucesso ao fornecedor |
+|12. Administrador recebe uma notificação que foi enviada com sucesso, a solicitação| 13. Sistema espera a resposta do fornecedor <br> 14. Sistema notifica para o administrador que o fornecedor enviou uma resposta  |
+|15. Administrador acessa a resposta do fornecedor <br> |
 
 
 <br>
