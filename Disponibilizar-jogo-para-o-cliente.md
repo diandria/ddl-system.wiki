@@ -14,7 +14,7 @@
 | ------------ | ------------            |
 | Nome | Disponibilizar jogo ao cliente|
 | Atores | Administrador (Principal) |
-| Sumário | Verifica credencial e libera o jogo para o cliente |
+| Sumário |Administrador Verifica credencial e libera o jogo para o cliente |
 | Complexidade | Media |
 | Pré-condições | Fornecedor enviar credencial  |
 | Pós-condição | Liberar acesso ao cliente |
