@@ -16,7 +16,7 @@
 - <a href="https://github.com/diandria/ddl-system/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso"><b>Especificação de Cenário de Caso de Uso</b></a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-Credencial">Solicitar Credencial</a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/Disponibilizar-jogo-para-o-clienteo">Disponibilizar Jogo para o Cliente</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Disponibilizar-jogo-para-o-cliente">Disponibilizar Jogo para o Cliente</a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso"><b>Video Explicativo : Modelo de Casos de Uso</b></a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Diagrama%20de%20Classe%20de%20Dom%C3%ADnio"><b>Diagrama de Classe de Domínio
 </b></a>
