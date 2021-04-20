@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://i.pinimg.com/originals/b0/1d/b0/b01db07a2e196a4cee5cb18a0c1a86c6.png" />
-  <p>Nessa seção temos a especificação de cenário do Caso de Uso: UC003 <b>Fornecer Jogo</b></p>
+  <p>Nessa seção temos a especificação de cenário do Caso de Uso: UC003 <b>Verificar Solicitação</b></p>
   <br>
 </div>
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Fornecer Jogo
@@ -9,15 +9,15 @@
 ## Fornecer Jogo
 <br>Nome : _**Leonardo Willers Alves Pinto**_
 <br>TIA  : **_41949420_**
-### Caso de Uso Fornecer Jogo - Visão Fornecedor
+### Caso de Uso Verificar Solicitação - Visão Administrador
 | Identificador | UC003 |
 | ------------ | ------------            |
-| Nome | Fornecer Credencial             |
-| Atores |Fornecedor de Jogos (Principal)|
-| Sumário | Permitir que as credencias dos jogos sejam liberadas para serem utilizadas na plataforma Gameflix|
+| Nome | Disponibilizar jogo ao cliente|
+| Atores | Administrador (Principal) |
+| Sumário | - |
 | Complexidade | Media |
-| Pré-condições | O fornecedor precisa ter um contrato com a Gameflix.  |
-| Pós-condição | O fornecedor entrega a credencial registrada. |
+| Pré-condições | Fornecedor enviar credencial  |
+| Pós-condição | Liberar acesso ao cliente |
 | Pontos de Inclusão | Não ha  |
 | Pontos de Extensão |  Não ha |
 
@@ -26,7 +26,14 @@
 ### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|1.Fornecedor acessa a solicitação do administrador, por email ,contendo os dados ( Nome do cliente e CPF , tempo de uso da credencial , numero identificação do contrato com a game).  <br>2.Fornecedor verifica se o contrato ainda está ativo.<br>3.Fornecedor registra os dados do cliente em uma credencial .<br>                                               4.Fornecedor ativa a credencial pelo tempo de uso estipulado pelo cliente.                                         <br>5.Fornecedor envia a credencial para a Gameflix.  |6.Sistema recebe uma notificação , que teve uma resposta do fornecedor.<br>                                                                                                 7.Sistema registra na base de dados que foram utilizadas mais uma credencial desse fornecedor<br>8.Sistema notifica administrador que foi enviada a credencial e espera a ativação  |
+|1.Administrador acessa notificação enviada pelo sistema que uma nova credencial foi gerada |2.Sistema mostra o cliente que efetuou a compra da credencial , chave de acesso , nome do jogo e tempo de liberação.<br> 3.Sistema da opção para acessar perfil do cliente para cadrastar credencial |
+| 4.Administrador Acessa perfil do cliente | 5.Sistema mostra perfil do cliente com as solicitações pendentes dos jogos comprados |
+| 6.Administrador acessa solicitação para registrar credencial | 7. Sistema solicita credencial e tempo de aluguel |
+| 8.Administrador informa e submete | 9. Sistema registra no banco de dados que a credencial está sendo usada e qual seu tempo de duração 
+  <br>10. Sistema atualiza status da solicitação feita pelo cliente para concluido <br>11. Sistema notifica o cliente que a jogo está ativo e mostra o seu tempo de duração <br>12. Sistema notifica administrador que a credencial foi registrada com sucesso|
+
+
+
 
 
 <br>
