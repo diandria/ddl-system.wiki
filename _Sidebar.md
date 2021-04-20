@@ -14,7 +14,7 @@
     - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#usos">Usos</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Construção-do-Diagrama-de-Caso-de-Uso#diagrama-de-caso-de-uso">Diagrama de caso de uso</a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso"><b>Especificação de Cenário de Caso de Uso</b></a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar Jogo</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-Credencial">Solicitar Credencial</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Disponibilizar-jogo-para-o-cliente">Disponibilizar Jogo para o Cliente</a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso"><b>Video Explicativo : Modelo de Casos de Uso</b></a>
