@@ -44,17 +44,17 @@ No dicionário de dados abaixo temos uma descrição resumida dos atores e de se
 |  Fornecedor de jogos | Empresa que possui parceria com a empresa, que irá disponibilizar as credenciais dos jogos|
 
 #### Casos de Usos
-| Casos de Uso | Descrição  |
-| ------------ | ------------ |
-| Solicitar Jogo | O cliente irá escolher um dos jogos para alugar, e irá preencher uma solicitação que será encaminhado para o administrador do Gameflix, será feita uma solicitação de pagamento o qual deve escolher ou não pagar |
-|Verificar Status da Solicitação| O cliente tem a opção de verificar o status de sua solicitação|
-| Verificar Solicitação do Cliente| O administrador pode a qualquer momento verificar as solicitações dos clientes feitas |
-|Restringir Cliente | Ao verificar que não foi realizado o pagamento do aluguel o administrador pode restringir o cliente|
-|Solicitar Credencial| Administrador pode solicitar uma credencial de acesso para um jogo, a um dos fornecedores parceiros |
-|Disponibilizar Jogo para o Cliente| Ao ter uma credencial de acesso para um jogo, o administrador pode ativar para o cliente que solicitou e disponibilizar o acesso|
-|Verificar Disponibilidade dos Jogos| O administrador pode verificar a qualquer momento quais jogos estão ou não disponíveis na plataforma|
-|Verificar Solicitação de Credencial| O administrador pode a qualquer momento verificar qual o status das solicitações feitas para o fornecedor de liberação de credencial|
-| Fornecer credencial | O fornecedor irá receber a solicitação da liberação, e irá liberar a credencial solicitada repassando-a para o administrador|
+| Casos de Uso | Ator | Descrição  |
+| ------------ |------------ | ------------ |
+| Solicitar Jogo | Cliente | O cliente irá escolher um dos jogos para alugar, e irá preencher uma solicitação que será encaminhado para o administrador do Gameflix, será feita uma solicitação de pagamento o qual deve escolher ou não pagar |
+|Verificar Status da Solicitação| Cliente | O cliente tem a opção de verificar o status de sua solicitação|
+| Verificar Solicitação do Cliente| Administrador |O administrador pode a qualquer momento verificar as solicitações dos clientes feitas |
+|Restringir Cliente | Administrador |Ao verificar que não foi realizado o pagamento do aluguel o administrador pode restringir o cliente|
+|Solicitar Credencial| Administrador | Administrador pode solicitar uma credencial de acesso para um jogo, a um dos fornecedores parceiros |
+|Disponibilizar Jogo para o Cliente| Administrador | Ao ter uma credencial de acesso para um jogo, o administrador pode ativar para o cliente que solicitou e disponibilizar o acesso|
+|Verificar Disponibilidade dos Jogos| Administrador | O administrador pode verificar a qualquer momento quais jogos estão ou não disponíveis na plataforma|
+|Verificar Solicitação de Credencial| Administrador |  O administrador pode a qualquer momento verificar qual o status das solicitações feitas para o fornecedor de liberação de credencial|
+| Fornecer credencial | Fornecedor de jogos| O fornecedor irá receber a solicitação da liberação, e irá liberar a credencial solicitada repassando-a para o administrador|
 
 
 ### Diagrama de caso de uso
