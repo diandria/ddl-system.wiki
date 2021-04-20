@@ -41,7 +41,7 @@
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 |5.Administrador verifica que a credencial está incorreta <br> 6.Administrador acessa a opção de entrar em contato com o fornecedor  |7.Sistema solicita para o administrador quais informações estão incorretas <br>|
-|8. Administrador submete |9.Sistema envia para o fornecedor <br> 10.Notifica para administrador que foi enviado a solicitação |
+|8.Administrador submete |9.Sistema envia uma notificação para o fornecedor sobre os dados incorretos <br> 10.Sistema notifica para administrador que entrou em contato com o fornecedor |
 
 
 
