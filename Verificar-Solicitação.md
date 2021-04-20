@@ -3,13 +3,13 @@
   <p>Nessa seção temos a especificação de cenário do Caso de Uso: UC003 <b>Verificar Solicitação</b></p>
   <br>
 </div>
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Fornecer Jogo
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > Especificação de Cenário de Caso de Uso > Disponibilizar jogo para o cliente
 
 
-## Fornecer Jogo
+## Disponibilizar jogo para o cliente
 <br>Nome : _**Leonardo Willers Alves Pinto**_
 <br>TIA  : **_41949420_**
-### Caso de Uso Verificar Solicitação - Visão Administrador
+### Caso de Uso Disponibilizar jogo para o cliente - Visão Administrador
 | Identificador | UC003 |
 | ------------ | ------------            |
 | Nome | Disponibilizar jogo ao cliente|
