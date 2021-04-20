@@ -22,14 +22,15 @@ Para cada ator do nosso diagrama temos os seguintes processos:
     - Verificar Status da Solicitação
 
 - **Administrador:**
-    - Verificar Solicitação
-    - Restringir Cliente
+    - Verificar Solicitação do Cliente
+    - Restringir Cliente (extend)
     - Solicitar Credencial
     - Verificar Disponibilidade dos Jogos
-    - Enviar Jogo para o Cliente
+    - Verificar Solicitação de Credencial
+    - Disponibilizar Jogo para o Cliente
 
 - **Fornecedor de jogos:**
-    - Fornecer credencial do jogo
+    - Fornecer Credencial
 
 ### Dicionário de dados
 
@@ -42,16 +43,17 @@ No dicionário de dados abaixo temos uma descrição resumida dos atores e de se
 |  Administrador | Funcionário da Gameflix que irá gerenciar os pedidos |
 |  Fornecedor de jogos | Empresa que possui parceria com a empresa, que irá disponibilizar as credenciais dos jogos|
 
-#### Usos
-| Uso | Descrição  |
+#### Casos de Usos
+| Casos de Uso | Descrição  |
 | ------------ | ------------ |
 | Solicitar Jogo | O cliente irá escolher um dos jogos para alugar, e irá preencher uma solicitação que será encaminhado para o administrador do Gameflix, será feita uma solicitação de pagamento o qual deve escolher ou não pagar |
 |Verificar Status da Solicitação| O cliente tem a opção de verificar o status de sua solicitação|
-| Verificar Solicitação| O administrador pode a qualquer momento verificar as solicitações dos clientes feitas |
+| Verificar Solicitação do Cliente| O administrador pode a qualquer momento verificar as solicitações dos clientes feitas |
 |Restringir Cliente | Ao verificar que não foi realizado o pagamento do aluguel o administrador pode restringir o cliente|
 |Solicitar Credencial| Administrador pode solicitar uma credencial de acesso para um jogo, a um dos fornecedores parceiros |
-|Enviar Jogo para o Cliente| Ao ter uma credencial de acesso para um jogo, o administrador pode ativar para o cliente e disponibilizar o acesso|
+|Disponibilizar Jogo para o Cliente| Ao ter uma credencial de acesso para um jogo, o administrador pode ativar para o cliente que solicitou e disponibilizar o acesso|
 |Verificar Disponibilidade dos Jogos| O administrador pode verificar a qualquer momento quais jogos estão ou não disponíveis na plataforma|
+|Verificar Solicitação de Credencial| O administrador pode a qualquer momento verificar qual o status das solicitações feitas para o fornecedor de liberação de credencial|
 | Fornecer credencial | O fornecedor irá receber a solicitação da liberação, e irá liberar a credencial solicitada repassando-a para o administrador|
 
 
