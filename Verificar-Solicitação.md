@@ -29,7 +29,7 @@
 |1.Administrador acessa notificação enviada pelo sistema que uma nova credencial foi gerada |2.Sistema mostra o cliente que efetuou a compra da credencial , chave de acesso , nome do jogo e tempo de liberação.<br> 3.Sistema da opção para acessar perfil do cliente para cadrastar credencial |
 | 4.Administrador Acessa perfil do cliente | 5.Sistema mostra perfil do cliente com as solicitações pendentes dos jogos comprados |
 | 6.Administrador acessa solicitação para registrar credencial | 7. Sistema solicita credencial e tempo de aluguel |
-| 8.Administrador informa e submete | 9. Sistema registra no banco de dados que a credencial está sendo usada e qual seu tempo de duração 
+| 8.Administrador informa e submete | 9. Sistema registra no banco de dados que a credencial está sendo usada e qual seu tempo de duração| 
   <br>10. Sistema atualiza status da solicitação feita pelo cliente para concluido <br>11. Sistema notifica o cliente que a jogo está ativo e mostra o seu tempo de duração <br>12. Sistema notifica administrador que a credencial foi registrada com sucesso|
 
 
