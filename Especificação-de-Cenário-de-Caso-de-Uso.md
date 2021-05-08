@@ -12,6 +12,6 @@ Cenários de Caso de Uso:
 - **Diandria Xavier:**
     - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
 - **Daiane da Silva Urias Pereira:**
-    - <a href="https://github.com/diandria/ddl-system/wiki/Aprovar-solicitação-do-jogo">Aprovar solicitação do jogo</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-Credencial">Solicitar Credencial</a>
 - **Leonardo Willers Alves Pinto:**
     - <a href="https://github.com/diandria/ddl-system/wiki/Fornecer-jogo">Fornecer jogo</a>
