@@ -31,6 +31,6 @@
 - <a href="https://github.com/diandria/ddl-system/wiki/Diagrama%20de%20Classe%20de%20Dom%C3%ADnio"><b>Diagrama de Classe de Domínio
 </b></a>
 - <a href="https://github.com/diandria/ddl-system/wiki/"><b>Diagramas de Sequência Inicial</b></a>
- - <a href="https://github.com/diandria/ddl-system/wiki/">Solicitar Jogo</a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/">Solicitar Credencial</a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/">Disponibilizar Jogo para o Cliente</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/">Solicitar Jogo</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/">Solicitar Credencial</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/">Disponibilizar Jogo para o Cliente</a>
