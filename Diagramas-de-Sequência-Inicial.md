@@ -11,7 +11,7 @@
 
 Diagramas de sequência iniciais para os casos de uso:
 - **Diandria Xavier:**
-    - <a href=" ">Solicitar jogo</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequência-Inicial:-Solicitar-Jogo">Solicitar Jogo</a>
 - **Daiane da Silva Urias Pereira:**
     - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
 - **Leonardo Willers Alves Pinto:**
