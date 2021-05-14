@@ -15,4 +15,4 @@ Diagramas de sequência iniciais para os casos de uso:
 - **Daiane da Silva Urias Pereira:**
     - <a href=" ">Solicitar Credencial</a>
 - **Leonardo Willers Alves Pinto:**
-   - <a href=" ">Disponibilizar Jogo para o Cliente</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
