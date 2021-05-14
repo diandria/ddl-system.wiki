@@ -32,5 +32,5 @@
 </b></a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia"><b>Diagramas de Sequência Inicial</b></a>
    - <a href="https://github.com/diandria/ddl-system/wiki/">Solicitar Jogo</a>
-   - <https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
    - <a href="https://github.com/diandria/ddl-system/wiki/">Disponibilizar Jogo para o Cliente</a>
