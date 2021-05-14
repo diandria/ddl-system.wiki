@@ -1,5 +1,18 @@
 <div align="center">
   <img src="https://i.pinimg.com/originals/b0/1d/b0/b01db07a2e196a4cee5cb18a0c1a86c6.png" />
   <h1><b>DDL System</b></h1>
-  <p>Nessa seção temos o Diagrama de Classe de Domínio</p>
+  <p>Nessa seção temos o Diagramas de Sequência Inicial</p>
 </div>
+
+
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Diagramas de Sequência Inicial
+
+## Diagramas de Sequência Inicial
+
+Diagramas de sequência iniciais para os casos de uso:
+- **Diandria Xavier:**
+    - <a href=" ">Solicitar jogo</a>
+- **Daiane da Silva Urias Pereira:**
+    - <a href=" ">Solicitar Credencial</a>
+- **Leonardo Willers Alves Pinto:**
+   - <a href=" ">Disponibilizar Jogo para o Cliente</a>
