@@ -13,6 +13,6 @@ Diagramas de sequência iniciais para os casos de uso:
 - **Diandria Xavier:**
     - <a href=" ">Solicitar jogo</a>
 - **Daiane da Silva Urias Pereira:**
-    - <a href=" ">Solicitar Credencial</a>
+       - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
 - **Leonardo Willers Alves Pinto:**
    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
