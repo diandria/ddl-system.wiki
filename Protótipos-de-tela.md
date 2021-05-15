@@ -10,9 +10,10 @@
 
 
 - **Diandria Xavier:**
-    - <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela:-Solicitar-Jogo---Visão-Cliente">Solicitar jogo -  Visão Cliente</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela:-Solicitar-Jogo---Visão-Cliente">Solicitar Jogo -  Visão Cliente</a>
 - **Daiane da Silva Urias Pereira:**
-    - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-Credencial">Solicitar Credencial</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Prot%C3%B3tipos-de-tela:-Solicitar-Credencial">Solicitar Credencial -  Visão Administrador</a>
 - **Leonardo Willers Alves Pinto:**
-   - <a href="https://github.com/diandria/ddl-system/wiki/Disponibilizar-jogo-para-o-cliente">Disponibilizar Jogo para o Cliente</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/Prot%C3%B3tipos-de-tela-:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente -  Visão Administrador</a>
 
+  
