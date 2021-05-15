@@ -19,7 +19,7 @@ Na tela inicial o administrador é avisado que uma nova credencial foi gerada.
 <hr>
 
 ### 2 - Liberar credencial
-O administrador clica no botão "liberar credencial".
+O administrador clica no botão , "**liberar credencial**".
 <br><br>
 <img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%202.png" />
 <hr>
