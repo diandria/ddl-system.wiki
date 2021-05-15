@@ -1,4 +1,4 @@
-## Indíce
+## Sumário
 
 - <a href="https://github.com/diandria/ddl-system/wiki/Integrantes"><b>Integrantes</b></a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Descrição"><b>Descrição</b></a>
