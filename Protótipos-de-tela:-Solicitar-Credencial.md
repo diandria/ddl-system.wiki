@@ -27,7 +27,7 @@ O sistema vai exibir todos os pedidos pendentes, então o administrador irá cli
 ### 3 - Escolher um fornecedor
 O sistema vai exibir todos os dados do pedido selecionado, e o administrador pode clicar para escolher um fornecedor que irá solicitar a credencial do jogo, clicando no botão **"Solicitar Credencial à Um Fornecedor"**.
 <br><br>
-<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/solicitar-credencial/Tela%203.png" />
+<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/solicitar-credencial/Tela%203.1.png" />
 <hr>
 
 ### 4 - Selecionar um fornecedor
