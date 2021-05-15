@@ -36,5 +36,5 @@
   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
 - <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela"><b>Prototipos de tela</b></a>
    - <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela:-Solicitar-Jogo---Visão-Cliente">Solicitar Jogo -  Visão Cliente</a>
-   - <a href="https://github.com/diandria/ddl-system/wiki/Prot%C3%B3tipos-de-tela:-Solicitar-Credencial">Solicitar Credencial</a>
-  - <a href="https://github.com/diandria/ddl-system/wiki/Prot%C3%B3tipos-de-tela-:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/Prot%C3%B3tipos-de-tela:-Solicitar-Credencial">Solicitar Credencial -  Visão Administrador</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Prot%C3%B3tipos-de-tela-:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente -  Visão Administrador</a>
