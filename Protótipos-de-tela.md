@@ -10,7 +10,7 @@
 
 
 - **Diandria Xavier:**
-    - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-jogo">Solicitar jogo</a>
+    - <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela:-Solicitar-Jogo---Visão-Cliente">Solicitar jogo -  Visão Cliente</a>
 - **Daiane da Silva Urias Pereira:**
     - <a href="https://github.com/diandria/ddl-system/wiki/Solicitar-Credencial">Solicitar Credencial</a>
 - **Leonardo Willers Alves Pinto:**
