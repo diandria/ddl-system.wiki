@@ -34,3 +34,7 @@
    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequência-Inicial:-Solicitar-Jogo">Solicitar Jogo</a>
    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
+- <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela"><b>Prototipos de tela</b></a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/Protótipos-de-tela:-Solicitar-Jogo---Visão-Cliente">Solicitar Jogo -  Visão Cliente</a>
+   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
+  - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
