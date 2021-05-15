@@ -49,20 +49,18 @@ O sistema após finalizar o pagamento ele exibe uma tela com uma mensagem de suc
 <hr>
 
 ## Fluxo alternativo 1: Jogo não encontrado
-
-### 1 - Buscar jogo
 Caso o sistema não encontre nenhum jogo que o cliente buscou, é exibido novamente o campo de busca para que o cliente verifique a ortografia ou digite o nome de outro jogo.
 <br><br>
 <img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/solicitar-jogo/Desktop%20-%208.png" />
 <hr>
 
-### 2 - Não aceitar o valor
+## Fluxo alternativo 2: Não aceitar o valor
 Após o sistema exibir o resumo do pedido com o valor final do aluguel, o cliente pode não concordar o valor, e para que ele altere isso ele pode clicar em 'Alterar', voltando assim para o passo anterior e definindo uma nova quantidade de dias para o aluguel.
 <br><br>
 <img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/solicitar-jogo/Desktop%20-%204.png" />
 <hr>
 
-### 3 - Formulário de pagamento preenchido incorretamente
+## Fluxo alternativo 3: Formulário de pagamento preenchido incorretamente
 Após o cliente preencher o formulário de pagamento, o sistema fará a validação dos dados preenchidos, caso o sistema encontre alguma inconsistência, será exibido uma mensagem de erro e solicitando que o cliente corrija os campos incorretos.
 <br><br>
 <img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/solicitar-jogo/Desktop%20-%209.png" />
