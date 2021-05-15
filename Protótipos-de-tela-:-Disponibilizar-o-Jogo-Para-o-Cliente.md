@@ -21,7 +21,7 @@ Na tela inicial o administrador é avisado que uma nova credencial foi gerada.
 ### 2 - Liberar credencial
 O administrador clica no botão , "**liberar credencial**".
 <br><br>
-<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%202.png" />
+<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%202.1.png" />
 <hr>
 
 ### 3 - Sistema
@@ -35,6 +35,6 @@ O sistema irá mostrar uma tela que a "credencial foi liberada com sucesso".
 ## Fluxo alternativo 1: Dados inconsistentes.
 Caso o sistema encontre alguma inconsistencia em relação ao tempo da credencial e o tempo alugado o administrador reporta para o fornecedor. 
 <br><br>
-<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%204.png" />
+<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%204.1.png" />
 <hr>
 
