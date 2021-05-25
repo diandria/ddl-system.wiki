@@ -30,15 +30,6 @@
 |4.Administrador verifica se os dados estão corretos <br> 5.Administrador acessa a opção para registrar a credencial|6. Sistema registra no banco de dados que a credencial está sendo usada e qual seu tempo de duração<br>7. Sistema atualiza status da solicitação feita pelo cliente para concluido <br>8. Sistema notifica o cliente que a jogo está ativo e mostra o seu tempo de duração <br>9. Sistema notifica administrador que a credencial foi registrada com sucesso|
 
 
-
-
-
-
-
-############################LEO
-
-
-
 <br>
 
 ### Fluxo alternativo - Passo 5: Administrador verifica que a credencial está incorreta
