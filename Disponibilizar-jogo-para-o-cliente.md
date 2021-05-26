@@ -26,8 +26,8 @@
 ### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|1.Administrador acessa notificação enviada pelo sistema que uma nova credencial foi gerada |2.Sistema mostra o cliente que efetuou a compra da credencial , chave de acesso , nome do jogo e tempo de liberação.<br> 3.Sistema da a opçao de registrar a credencial <br>|
-|4.Administrador verifica se os dados estão corretos <br> 5.Administrador acessa a opção para registrar a credencial|6. Sistema registra no banco de dados que a credencial está sendo usada e qual seu tempo de duração<br>7. Sistema atualiza status da solicitação feita pelo cliente para concluido <br>8. Sistema notifica o cliente que a jogo está ativo e mostra o seu tempo de duração <br>9. Sistema notifica administrador que a credencial foi registrada com sucesso|
+|1.Administrador verifica que há notificação, enviada pelo sistema, que uma nova credencial foi gerada <br> 2. Administrador busca na plataforma as solicitações de credencial com chave gerada|3.Sistema mostra todas as solicitações de credenciais com chaves 2.Sistema mostra o cliente que efetuou a compra da credencial , chave de acesso , nome do jogo e tempo de liberação.<br> 3.Sistema da a opçao de registrar a credencial <br>|
+|4.Administrador verifica se os dados estão corretos <br> 5.Administrador acessa a opção para registrar a credencial|6. Sistema registra no banco de dados que a credencial está sendo usada e qual seu tempo de duração<br>7. Sistema atualiza status da solicitação feita pelo cliente para concluído <br>8. Sistema notifica o cliente que a jogo está ativo e mostra o seu tempo de duração <br>9. Sistema notifica administrador que a credencial foi registrada com sucesso|
 
 
 <br>
