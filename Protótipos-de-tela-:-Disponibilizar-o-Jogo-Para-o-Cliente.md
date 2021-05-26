@@ -12,19 +12,25 @@ _**TIA: 4194942-0**_
 
 ## Fluxo principal
 
-### 1 - Administrador acessa notificação
-Na tela inicial o administrador é avisado que uma nova credencial foi gerada.
+### 1 - Administrador acessa solicitações de credencial. 
+Na tela inicial o administrador é avisado que uma nova credencial foi gerada e clica no botão "**Verificar Solicitação da Credencial**".
 <br><br>
-<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%201.png" />
+<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Tela%201.png" />
 <hr>
 
-### 2 - Liberar credencial
+### 2 - Administrador seleciona credencial
+O administrador busca na plataforma por solicitações com credencial gerada e seleciona uma que ainda não foi liberada.
+<br><br>
+<img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Tela%202.png" />
+<hr>
+
+### 3 - Liberar credencial
 O administrador clica no botão , "**liberar credencial**".
 <br><br>
 <img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%202.1.png" />
 <hr>
 
-### 3 - Sistema
+### 4 - Sistema
 O sistema irá mostrar uma tela que a "credencial foi liberada com sucesso".
 <br><br>
 <img src="https://github.com/diandria/ddl-system/blob/main/img/prototipos/disponibilizar-jogo/Desktop%20-%203.png" />
