@@ -33,11 +33,11 @@
 
 <br>
 
-### Fluxo alternativo - Passo 5: Administrador verifica que a credencial está incorreta
+### Fluxo alternativo - Passo 6: Administrador verifica que a credencial está incorreta
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|5.Administrador verifica que a credencial está incorreta <br> 6.Administrador acessa a opção de entrar em contato com o fornecedor  |7.Sistema solicita para o administrador quais informações estão incorretas <br>|
-|8.Administrador submete |9.Sistema envia uma notificação para o fornecedor sobre os dados incorretos <br> 10.Sistema notifica para administrador que entrou em contato com o fornecedor |
+|6.Administrador verifica que a credencial está incorreta <br> 7.Administrador acessa a opção de entrar em contato com o fornecedor  |8.Sistema solicita para o administrador quais informações estão incorretas <br>|
+|9.Administrador submete |10.Sistema envia uma notificação para o fornecedor sobre os dados incorretos <br> 11.Sistema notifica para administrador que entrou em contato com o fornecedor |
 
 
 
