@@ -17,7 +17,7 @@ _**TIA: 3190751-2**_
 | Atores | Cliente (principal) |
 | Sumário | Permite que o cliente solicite o aluguel de um jogo na plataforma Gameflix |
 | Complexidade | Alto |
-| Pré-condições | O cliente deve estar registrado na plataforma |
+| Pré-condições | O cliente deve estar logado na plataforma |
 | Pós-condição | Solicitação de aluguel do jogo gerada |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
@@ -27,26 +27,26 @@ _**TIA: 3190751-2**_
 ### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| 1. Cliente informa suas credenciais | 2. O sistema busca as credenciais no banco de dados validando as credenciais do cliente. <br>3. O sistema solicita o nome do jogo |
-| 4. Cliente informa o nome do jogo | 5. Sistema busca do jogo informado no banco de dados<br> 6. Sistema exibe as opções de jogos encontrados<br> 7. Sistema pede para que o cliente escolha um dos jogos exibidos |
-| 8. Cliente informa o jogo escolhido| 9. Sistema solicita a quantidade de tempo do aluguel|
-| 10. Cliente informa o tempo que deseja alugar o jogo | 11. Sistema calcula do valor do aluguel com base na quantidade de dias informada pelo cliente<br>12. Sistema exibe para o cliente a informação do preço do aluguel do jogo |
-| 13. Cliente aceita o valor | 14. Sistema armazena o pedido de aluguel no banco de dados<br> 15. Sistema exibe para o cliente um formulário solicitando informações de pagamento (Forma de pagamento, Nome, Número do cartão) |
-| 16. Cliente preenche as informações de pagamento | 17. Sistema valida os dados<br> 18. Sistema envia uma notificação com a solicitação para o administrador  |
+|  | 1. O sistema solicita o nome do jogo |
+| 2. Cliente informa o nome do jogo | 3. Sistema busca do jogo informado no banco de dados<br> 4. Sistema exibe as opções de jogos encontrados<br> 5. Sistema pede para que o cliente escolha um dos jogos exibidos |
+| 6. Cliente informa o jogo escolhido| 7. Sistema solicita a quantidade de tempo do aluguel|
+| 8. Cliente informa o tempo que deseja alugar o jogo | 9. Sistema calcula do valor do aluguel com base na quantidade de dias informada pelo cliente<br>10. Sistema exibe para o cliente a informação do preço do aluguel do jogo |
+| 11. Cliente aceita o valor | 12. Sistema armazena o pedido de aluguel no banco de dados<br> 13. Sistema exibe para o cliente um formulário solicitando informações de pagamento (Forma de pagamento, Nome, Número do cartão) |
+| 14. Cliente preenche as informações de pagamento | 15. Sistema valida os dados<br> 16. Sistema envia uma notificação com a solicitação para o administrador  |
 
 <br>
 
-### Fluxo alternativo - Passo 5: _Jogo não encontrado_
+### Fluxo alternativo - Passo 3: _Jogo não encontrado_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 5. O sistema informa que o jogo informado pelo usuário não existe no catalogo<br> 6. Sistema pede para que o usuário verifique a ortografia<br> 7. Sistema volta a partir do passo 3 |
+|  | 4. O sistema informa que o jogo informado pelo usuário não existe no catalogo<br> 5. Sistema pede para que o usuário verifique a ortografia<br> 6. Sistema volta a partir do passo 2 |
 
-### Fluxo alternativo - Passo 13: _O cliente não dá o aceite no valor do aluguel_
+### Fluxo alternativo - Passo 11: _O cliente não dá o aceite no valor do aluguel_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-| 13. O usuário não da aceite no valor | 14. Sistema irá volta a partir passo 9 |
+| 11. O usuário não da aceite no valor | 12. Sistema irá volta a partir passo 8 |
 
-### Fluxo alternativo - Passo 17: _Dados incorretos ou inválidos_
+### Fluxo alternativo - Passo 15: _Dados incorretos ou inválidos_
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
-|  | 18. O sistema sistema informa que os dados estão incorretos<br> 19. Sistema volta para passo 15 |
+|  | 15. O sistema sistema informa que os dados estão incorretos<br> 16. Sistema volta para passo 13 |
