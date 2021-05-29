@@ -5,11 +5,11 @@
 </div>
 
 
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Diagramas de Sequência
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Diagramas de Sequência e Diagrama de Classe de Projeto
 
-## Diagramas de Sequência
+## Diagramas de Sequência e Diagrama de Classe de Projeto
 
-Diagramas de sequência iniciais para os casos de uso:
+Diagramas de sequência iniciais e completos e Diagrama de Classe de Projeto para os casos de uso:
 - **Diandria Xavier:**
     - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequência-Inicial:-Solicitar-Jogo">Solicitar Jogo</a>
 - **Daiane da Silva Urias Pereira:**
