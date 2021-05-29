@@ -4,7 +4,7 @@
   <br>
 </div>
 
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial" target="_blank"> Diagramas de Sequência</a>> Solicitar Jogo
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial" target="_blank"> Diagramas de Sequência </a>> Solicitar Jogo
 
 ## Solicitar Jogo
 
