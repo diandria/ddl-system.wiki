@@ -6,7 +6,7 @@
 
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial" target="_blank"> Diagramas de Sequência e Diagrama de Classe de Projeto </a>> UC001 - Solicitar Jogo
 
-## Solicitar Jogo
+## UC001 - Solicitar Jogo
 
 **_Nome: Diandria Xavier Ferreira <br>_**
 **_TIA: 3190751-2_**
