@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://i.pinimg.com/originals/b0/1d/b0/b01db07a2e196a4cee5cb18a0c1a86c6.png" />
-  <p>Nessa seção temos o diagrama de sequência inicial do <b>Caso de Uso: UC001 Solicitar Jogo</b></p>
+  <p>Nessa seção temos os diagramas de sequência e diagrama de classe de projeto do <b>Caso de Uso: UC001 Solicitar Jogo</b></p>
   <br>
 </div>
 
@@ -19,7 +19,18 @@
 * Aceita o tempo o valor do aluguel
 * Preenche as informações de pagamento
 
-### Diagrama
+## Diagrama de Sequencia Inicial
 <div align="center">
   <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-inicial.png"/>
 </div>
+
+## Diagrama de Sequencia Completo
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-completo.png"/>
+</div>
+
+## Diagrama de Classe de Projeto
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-de-classe-de-projeto.png"/>
+</div>
+
