@@ -7,7 +7,7 @@
 
 <a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Diagramas de Sequência Completo
 
-## Diagramas de Sequência Inicial
+## Diagramas de Sequência Completo
 
 Diagramas de sequência iniciais para os casos de uso:
 - **Diandria Xavier:**
