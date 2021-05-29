@@ -30,7 +30,3 @@
    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequência-Inicial:-Solicitar-Jogo">Solicitar Jogo</a>
    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Solicitar-Credencial">Solicitar Credencial</a>
    - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
-- <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Completo"><b>Diagramas de Sequência Completo</b></a>
-   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequência-Completo:-Solicitar-Jogo">Solicitar Jogo</a>
-   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Completo:-Solicitar-Credencial">Solicitar Credencial</a>
-   - <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Completo:-Disponibilizar-o-Jogo-Para-o-Cliente">Disponibilizar Jogo para o Cliente</a>
