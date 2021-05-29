@@ -5,9 +5,9 @@
 </div>
 
 
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Diagramas de Sequência Inicial
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> >Diagramas de Sequência
 
-## Diagramas de Sequência Inicial
+## Diagramas de Sequência
 
 Diagramas de sequência iniciais para os casos de uso:
 - **Diandria Xavier:**
