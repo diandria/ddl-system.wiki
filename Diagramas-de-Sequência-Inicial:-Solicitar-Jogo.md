@@ -21,5 +21,5 @@
 
 ### Diagrama
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-sequencia-solicitar-jogo.jpeg"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-inicial.png"/>
 </div>
