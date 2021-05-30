@@ -4,7 +4,7 @@
   <br>
 </div>
 
-<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial" target="_blank"> Diagramas de Sequência Inicial </a>> Solicitar Credencial
+<a href="https://github.com/diandria/ddl-system/wiki" target="_blank">Home</a> > <a href="https://github.com/diandria/ddl-system/wiki/Diagramas-de-Sequ%C3%AAncia-Inicial" target="_blank"> Diagramas de Sequência </a>> Solicitar Credencial
 ## Solicitar Credencial
 
 _**Nome: Daiane da Silva Urias Pereira**_ <br>
@@ -17,9 +17,14 @@ _**TIA: 4199227-1**_
 * Seleciona um fornecedor 
 * Confirma solicitação da credencial
 
-### Diagrama
+### Diagrama Inicial
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-sequencia-solicitar-credencial.jpeg"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitarCredencialInicial.png"/>
+</div>
+
+### Diagrama Completo
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitarCredencialCompleto.png"/>
 </div>
 
 
