@@ -28,7 +28,7 @@
 | ------------ | ------------ |
 |1.Administrador verifica que há notificação, enviada pelo sistema, que uma nova credencial foi gerada <br> 2. Administrador busca na plataforma as solicitações feitas  para o fornecedor com credencial gerada|3.Sistema mostra, para o administrador, todas as solicitações feita para o fornecedor com status de credenciais geradas. |
 |4. Administrador acessa uma das solicitações esperando liberação. |5.Sistema mostra informações(nome e ano do jogo, numero do pedido, fornecedor, periodo e preço de aluguel e a credencial de liberação ) da solicitação de credencial selecionada.|
-|6.Administrador verifica se os dados estão corretos <br> 7.Administrador acessa a opção para registrar a credencial|8. Sistema atualiza status da solicitação feita pelo cliente para concluído <br>9. Sistema notifica o cliente que a jogo está ativo e mostra o seu tempo de duração <br>10. Sistema notifica administrador que a credencial foi registrada com sucesso|
+|6.Administrador verifica se os dados estão corretos <br> 7.Administrador acessa a opção para registrar a credencial|8. Sistema atualiza status da solicitação feita pelo cliente para concluído <br>9. Sistema notifica o cliente que a jogo está ativo <br>10. Sistema notifica administrador que a credencial foi registrada com sucesso|
 
 
 <br>
