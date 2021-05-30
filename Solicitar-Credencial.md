@@ -29,7 +29,8 @@ _**TIA: 4199227-1**_
 | ------------ | ------------ |
 | 1. Administrador acessa a plataforma <br> 2. Administrador busca na plataforma as solicitações pendentes | 3. Sistema mostra todas as solicitações pendentes para o administrador |
 | 4. Administrador acessa uma das solicitações com status de pagamento aprovado  |5. Sistema mostra as informações da solicitação (nome do cliente, CPF, nome do jogo, duração do aluguel, fornecedores disponíveis) <br>6. Sistema mostra opção para escolher um dos fornecedores disponíveis|
-|7. Administrador seleciona um fornecedor e submete|8. Sistema exibe os dados do fornecedor escolhido <br>  | 9.Adminstrador confirma e submete|10. Sistema preenche os dados de solicitação de credencial(nome do cliente, CPF, nome do jogo, duração do aluguel, fornecedor escolhido)<br>11. SIstema armazena o pedido de solicitação no banco de dados <br> 12.Sistema solicita confirmação de solicitação <br> 13.Sistema envia para o fornecedor escolhido uma solicitação contendo os dados <br> 14. Sistema avisa que foi enviado com sucesso a solicitação ao fornecedor |
+|7. Administrador seleciona um fornecedor e submete|8. Sistema exibe os dados do fornecedor escolhido <br>  |
+ 9.Adminstrador confirma e submete|10. Sistema preenche os dados de solicitação de credencial(nome do cliente, CPF, nome do jogo, duração do aluguel, fornecedor escolhido)<br>11. SIstema armazena o pedido de solicitação no banco de dados <br> 12.Sistema solicita confirmação de solicitação <br> 13.Sistema envia para o fornecedor escolhido uma solicitação contendo os dados <br> 14. Sistema avisa que foi enviado com sucesso a solicitação ao fornecedor |
 
 <br>
 
