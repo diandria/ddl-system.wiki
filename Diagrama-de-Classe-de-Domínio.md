@@ -62,7 +62,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 <h3><b> Fornecedor </b></h3>
 
   - A classe fornecedor representa os fornecedores de jogos que o sistema tem parceria para gerar as chaves de ativação, onde terá os atributos: Nome, Email  e Contrato;
-<h4>  Descrição dos Atributos da Classe Credencial </h4>
+<h4>  Descrição dos Atributos da Classe Fornecedor </h4>
 
 | Atributos | Descrição |
 | ------------- | ------------- |
