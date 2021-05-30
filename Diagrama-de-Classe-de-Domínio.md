@@ -30,8 +30,10 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 | Atributos | Descrição |
 | ------------- | ------------- |
-| Nome | Nome do jogo que será alugado |
-| Quantidade | Um jogo pode ter várias copias, sendo assim este atributo representa a quantidade de jogos disponíveis ainda para ser alugado|
+| Nome | Nome do jogo que o cliente deseja Alugar|
+| Descrição |Descrição do jogo de acordo com sua jogabilidade|
+| Nota de avaliação |Nota de avaliação de outros jogadores |
+
 
 
 <h3><b> Aluguel </b></h3>
@@ -53,7 +55,6 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | Atributos | Descrição |
 | ------------- | ------------- |
 | Token | Para liberar o jogo é necessário uma chave de acesso que será registrada na plataforma. Este  atributo representa esta chave. |
-| Duração  | A liberação do jogo terá uma duração especifica, solicitada pelo cliente. Este atributo representa quanto tempo o jogo ficará ativo para o cliente que fez o aluguel.  |
 | Data de Ativação | Quando o administrador libera o jogo ao cliente vinculando a credencial, é gerado uma data de ativação |
 
 
