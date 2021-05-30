@@ -18,7 +18,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 ### Diagrama de Classe de Domínio
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/Diagrama-de-Classe-2.0.jpeg"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/Diagrama_de_classe.png"/>
 </div>
 
 ## Dicionário - Identidade Conceitual das Classes
@@ -56,7 +56,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 | ------------- | ------------- |
 | Token | Para liberar o jogo é necessário uma chave de acesso que será registrada na plataforma. Este  atributo representa esta chave. |
 | Data de Ativação | Quando o administrador libera o jogo ao cliente vinculando a credencial, é gerado uma data de ativação |
-
+|Status|Status que a credencial pode estar |
 
 
 <h3><b> Fornecedor </b></h3>
