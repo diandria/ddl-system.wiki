@@ -12,16 +12,13 @@
 Para a criação das classes analisamos o nosso cenário de negócio e separamos os substantivos:
 - jogo
 - aluguel
-- quantidade de jogos
-- preço do aluguel
-- tempo máximo e mínimo de aluguel
-- credencial do jogo/chave de acesso
+- credencial do jogo/token
 - cliente
 - fornecedor
 
 ### Diagrama de Classe de Domínio
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-de-classe.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/Diagrama-de-Classe-2.0.jpeg"/>
 </div>
 
 ## Dicionário - Identidade Conceitual das Classes
