@@ -27,4 +27,9 @@ _**TIA: 4199227-1**_
   <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitarCredencialCompleto.png"/>
 </div>
 
+### Diagrama de Classe de Projeto
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagramaDeClasseDeProjeto.png"/>
+</div>
+
 
