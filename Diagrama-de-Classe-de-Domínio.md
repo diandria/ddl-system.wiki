@@ -25,7 +25,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 <h3><b> Jogo </b></h3>
 
-  - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome e Quantidade; 
+  - A classe Jogo representa o jogo que irá ser alugado por um cliente, onde terá os atributos: Nome , Descrição e Nota de avaliação; 
 <h4>  Descrição dos Atributos da Classe Jogo </h4>
 
 | Atributos | Descrição |
