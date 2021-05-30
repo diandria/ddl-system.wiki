@@ -26,3 +26,9 @@ _***TIA: 4194942-0***_
 <div align="center">
   <img src="https://github.com/diandria/ddl-system/blob/main/img/disponibilizar%20jogo%20completo.png"/>
 </div>
+
+
+### Diagrama de Classe de Projeto
+<div align="center">
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/Diagrama%20de%20%20Classe%20de%20Projeto.PNG"/>
+</div>
