@@ -74,7 +74,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 <h3><b> Cliente </b></h3>
 
   - A classe cliente representa os clientes que solicitam acesso aos jogos para a Gameflix, onde terá os atributos: Nome, CPF, Email e Senha;
-<h4>  Descrição dos Atributos da Classe Credencial </h4>
+<h4>  Descrição dos Atributos da Classe Cliente </h4>
 
 | Atributos | Descrição |
 | ------------- | ------------- |
