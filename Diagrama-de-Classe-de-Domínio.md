@@ -84,15 +84,11 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 |Senha| Senha eletrônica para o cliente logar na plataforma |
 
 <h2> Multiplicidades </h2>
+  - O jogo pode,  por ter várias copias, pertencer a vários  ou nenhum alugueis diferentes, porém um aluguel só deve ter um jogo; 
 
-  - O jogo pode,  por ter várias copias, pertencer a vários alugueis diferentes, porém um aluguel só tem um jogo; 
-  - O mesmo precisa de uma credencial para ser ativada. Um jogo, por ter várias copias, pode ter várias credenciais, porém uma credencial é única para cada cópia do jogo;
-  - Um jogo esta vinculado a um ou mais fornecedores, que podem liberar o acesso. E os fornecedores por sua vez, podem dar acesso a vários jogos;
-  - Um fornecedor pode gerar várias credencias diferentes, para diferentes copias dos jogos, porém cada credencial gerada esta vinculada a apenas um fornecedor especifico.
-  
-<br>
- 
-  - Para cada solicitação de jogo feita pelo cliente terá um aluguel diferente, porém um jogo, por ter diferentes copias, pode ter vinculado a ele vários alugueis de diferentes clientes;
-  - Um aluguel sempre é referente a um único jogo, porém um jogo, por ter várias copias diferentes, pode estar vinculado a diferentes alugueis;
+  - Para cada compra de um jogo feita pelo cliente terá um aluguel diferente, porém, por ter diferentes jogos, o cliente pode ter vinculado a ele vários ou nenhum alugueis;
+
   - Um aluguel gera uma credencial para ativação do jogo escolhido, e cada credencial gerada estará atrelada somente a aquele aluguel;
 
+  - Um fornecedor pode gerar várias credéncias diferentes, porém cada credencial gerada esta vinculada a apenas um fornecedor especifico.
+  
