@@ -21,7 +21,7 @@
 
 ## Diagrama de Sequencia Inicial
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-inicial.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-inicial-v2.png"/>
 </div>
 
 ## Diagrama de Sequencia Completo
