@@ -18,7 +18,7 @@ Para a criação das classes analisamos o nosso cenário de negócio e separamos
 
 ### Diagrama de Classe de Domínio
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/Diagrama_de_classe.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/diagrama-classe-dominio.png"/>
 </div>
 
 ## Dicionário - Identidade Conceitual das Classes
