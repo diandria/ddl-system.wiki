@@ -24,15 +24,13 @@ _**TIA: 3190751-2**_
 
 <br>
 
-### Fluxo principal
 | Ações do ator | Ações do sistema |
 | ------------ | ------------ |
 |  | 1. O sistema solicita o nome do jogo |
-| 2. Cliente informa o nome do jogo | 3. Sistema busca do jogo informado no banco de dados<br> 4. Sistema exibe as opções de jogos encontrados<br> 5. Sistema pede para que o cliente escolha um dos jogos exibidos |
-| 6. Cliente informa o jogo escolhido| 7. Sistema solicita a quantidade de tempo do aluguel|
-| 8. Cliente informa o tempo que deseja alugar o jogo | 9. Sistema calcula do valor do aluguel com base na quantidade de dias informada pelo cliente<br>10. Sistema exibe para o cliente a informação do preço do aluguel do jogo |
-| 11. Cliente aceita o valor | 12. Sistema armazena o pedido de aluguel no banco de dados<br> 13. Sistema exibe para o cliente um formulário solicitando informações de pagamento (Forma de pagamento, Nome, Número do cartão) |
-| 14. Cliente preenche as informações de pagamento | 15. Sistema valida os dados<br> 16. Sistema envia uma notificação com a solicitação para o administrador  |
+| 2. Cliente informa o nome do jogo | 3. Sistema busca do jogo informado no banco de dados<br> 4. Sistema exibe as opções de jogos encontrados<br> 5. Sistema pede para que o cliente escolha um dos jogos exibidos e a quantidade de tempo do aluguel |
+| 6. Cliente informa o jogo escolhido e o tempo que deseja alugar o jogo| 7. Sistema calcula do valor do aluguel com base na quantidade de dias informada pelo cliente<br>8. Sistema exibe para o cliente a informação do preço do aluguel do jogo |
+| 9. Cliente aceita o valor | 10. Sistema armazena o pedido de aluguel no banco de dados<br> 11. Sistema exibe para o cliente um formulário solicitando informações de pagamento (Forma de pagamento, Nome, Número do cartão) |
+| 12. Cliente preenche as informações de pagamento | 13. Sistema valida os dados<br> 14. Sistema envia uma notificação com a solicitação para o administrador  |
 
 <br>
 
