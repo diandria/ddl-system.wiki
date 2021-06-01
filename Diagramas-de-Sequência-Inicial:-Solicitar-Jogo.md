@@ -31,6 +31,6 @@
 
 ## Diagrama de Classe de Projeto
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-de-classe-de-projeto.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-de-classe-de-projeto-v2.png"/>
 </div>
 
