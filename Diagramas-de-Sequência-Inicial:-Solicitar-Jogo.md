@@ -26,7 +26,7 @@
 
 ## Diagrama de Sequencia Completo
 <div align="center">
-  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-completo.png"/>
+  <img src="https://github.com/diandria/ddl-system/blob/main/img/solicitar-jogo/diagrama-completo-v2.png"/>
 </div>
 
 ## Diagrama de Classe de Projeto
